@@ -1,0 +1,4 @@
+order_item_bucket,order_count,avg_order_qty,avg_order_amount_rmb,total_sales_amount_rmb
+"2-5行",113,515.4,2973.59,336016.12
+"6-10行",591,815.0,4664.81,2756901.39
+"10行以上",462,1194.2,6772.95,3129103.18

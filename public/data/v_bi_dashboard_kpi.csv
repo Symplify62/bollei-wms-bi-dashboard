@@ -1,0 +1,2 @@
+product_count,sku_count,batch_count,outbound_order_count,outbound_item_count,avg_items_per_order,current_inventory_qty,current_inventory_amount_rmb,available_qty,locked_qty,qc_hold_qty,defective_qty,historical_sales_qty,historical_sales_amount_rmb,historical_net_profit_rmb
+305,10929,20601,1166,11090,9.51,8000000,32166142.4,7585980,298259,77869,37892,1091635,6222020.69,1302356.0

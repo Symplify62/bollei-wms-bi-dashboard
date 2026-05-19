@@ -1,0 +1,121 @@
+customer_id,customer_code,customer_name,region,country,customer_type,customer_level,order_count,project_count,sales_qty,sales_amount_rmb,purchase_cost_rmb,gross_profit_rmb,capital_cost_rmb,warehouse_cost_rmb,sales_expense_rmb,net_profit_rmb,net_profit_rate,avg_inventory_age_at_sale
+88,CUST0088,"Morocco Importer/Agent 088",Africa,Morocco,Importer/Agent,C,20,11,19274,110633.11,79743.8,30889.31,3063.83,3689.77,2916.13,21219.59,0.1918,174.4
+87,CUST0087,"Peru Cash Buyer 087","South America",Peru,"Cash Buyer",C,13,11,16607,98029.43,70485.6,27543.83,2018.6,2102.24,2979.94,20443.03,0.2085,136.5
+5,CUST0005,"Chile Brand Owner 005","South America",Chile,"Brand Owner",A,16,10,13999,85153.85,59110.0,26043.85,1777.77,2239.28,2460.63,19566.22,0.2298,153.4
+65,CUST0065,"Colombia Supermarket/Department Store 065","South America",Colombia,"Supermarket/Department Store",C,9,7,14544,82652.89,57954.9,24697.99,1503.67,1490.12,2482.33,19221.81,0.2326,152.0
+99,CUST0099,"Philippines Chain Retailer 099",Other,Philippines,"Chain Retailer",B,15,10,15758,90560.95,65014.1,25546.85,1974.04,2192.98,2176.83,19202.89,0.212,143.8
+57,CUST0057,"Peru E-commerce Seller 057","South America",Peru,"E-commerce Seller",C,13,10,15723,92895.33,65925.6,26969.73,2164.71,2921.46,2838.04,19045.51,0.205,151.6
+93,CUST0093,"Ecuador Brand Owner 093","South America",Ecuador,"Brand Owner",B,12,7,16280,90636.85,64789.0,25847.85,2300.38,2927.44,2746.25,17873.73,0.1972,158.8
+72,CUST0072,"Nigeria E-commerce Seller 072",Africa,Nigeria,"E-commerce Seller",A,11,6,12616,78439.68,55320.2,23119.48,1461.54,1870.29,2072.73,17714.85,0.2258,153.8
+39,CUST0039,"Angola E-commerce Seller 039",Africa,Angola,"E-commerce Seller",B,11,6,12046,71554.47,49600.9,21953.57,1376.96,1324.69,1862.61,17389.34,0.243,134.8
+59,CUST0059,"Argentina Cash Buyer 059","South America",Argentina,"Cash Buyer",B,15,8,12298,77283.12,54576.3,22706.82,2004.1,1569.49,2259.13,16874.1,0.2183,168.2
+66,CUST0066,"Jordan Chain Retailer 066","Middle East",Jordan,"Chain Retailer",B,13,9,12859,81074.05,58564.8,22509.25,1947.42,2011.48,1787.5,16762.94,0.2068,184.2
+9,CUST0009,"Nigeria Brand Owner 009",Africa,Nigeria,"Brand Owner",B,12,8,14211,81776.31,58794.1,22982.21,2092.41,2047.78,2119.26,16722.74,0.2045,160.2
+10,CUST0010,"Ethiopia Brand Owner 010",Africa,Ethiopia,"Brand Owner",B,14,9,13800,76442.88,54451.2,21991.68,1517.13,2275.3,1952.16,16247.11,0.2125,140.5
+49,CUST0049,"Nigeria Wholesaler 049",Africa,Nigeria,Wholesaler,B,13,10,14407,82664.02,59736.8,22927.22,2254.34,2404.83,2099.47,16168.69,0.1956,153.5
+40,CUST0040,"Kenya E-commerce Seller 040",Africa,Kenya,"E-commerce Seller",C,12,8,13580,76857.55,54916.0,21941.55,1818.83,2405.55,2016.08,15701.18,0.2043,162.6
+101,CUST0101,"Peru Trading Company 101","South America",Peru,"Trading Company",B,14,9,15005,84340.33,61064.3,23276.03,2306.15,2999.89,2532.51,15437.52,0.183,165.3
+98,CUST0098,"Jordan Wholesaler 098","Middle East",Jordan,Wholesaler,B,15,8,12272,68664.32,48685.8,19978.52,1439.32,1649.71,1492.0,15397.45,0.2242,158.5
+55,CUST0055,"Ecuador Chain Retailer 055","South America",Ecuador,"Chain Retailer",B,12,6,14733,80983.4,57858.5,23124.9,2527.92,2908.48,2423.17,15265.29,0.1885,144.0
+110,CUST0110,"Angola Supermarket/Department Store 110",Africa,Angola,"Supermarket/Department Store",B,14,9,12767,72186.88,52842.7,19344.18,1105.82,1267.52,1907.7,15063.08,0.2087,116.4
+64,CUST0064,"Morocco Wholesaler 064",Africa,Morocco,Wholesaler,B,11,8,11777,72796.39,52415.4,20380.99,1810.88,1617.09,1894.35,15058.77,0.2069,171.7
+15,CUST0015,"Ghana Supermarket/Department Store 015",Africa,Ghana,"Supermarket/Department Store",A,14,7,11177,71907.57,50200.7,21706.87,2364.11,2473.6,1831.41,15037.85,0.2091,175.0
+119,CUST0119,"Jordan Brand Owner 119","Middle East",Jordan,"Brand Owner",A,9,7,10318,59726.68,41375.3,18351.38,1205.66,1274.15,1287.24,14584.37,0.2442,156.9
+31,CUST0031,"UK Chain Retailer 031",Other,UK,"Chain Retailer",B,11,9,12008,63813.31,44892.9,18920.41,1268.9,1716.56,1542.91,14391.88,0.2255,136.0
+76,CUST0076,"UAE Cash Buyer 076","Middle East",UAE,"Cash Buyer",A,16,11,12602,70165.79,50909.5,19256.29,1757.53,1799.21,1537.47,14162.1,0.2018,146.9
+91,CUST0091,"Ghana Supermarket/Department Store 091",Africa,Ghana,"Supermarket/Department Store",A,9,8,9557,60349.6,41880.1,18469.5,1394.13,1328.03,1598.75,14148.57,0.2344,155.2
+107,CUST0107,"Angola Importer/Agent 107",Africa,Angola,Importer/Agent,C,18,8,12824,71211.66,51374.4,19837.26,1919.49,1993.64,1839.84,14084.35,0.1978,163.6
+51,CUST0051,"Kuwait Importer/Agent 051","Middle East",Kuwait,Importer/Agent,C,14,7,11581,64231.51,45905.6,18325.91,1571.29,1404.25,1354.95,13995.42,0.2179,154.8
+112,CUST0112,"Ethiopia Importer/Agent 112",Africa,Ethiopia,Importer/Agent,C,5,4,10113,57891.52,41059.2,16832.32,847.14,718.94,1511.87,13754.37,0.2376,106.3
+89,CUST0089,"Angola Importer/Agent 089",Africa,Angola,Importer/Agent,B,12,9,12545,67614.25,48941.2,18673.05,1514.91,1658.94,1763.06,13736.03,0.2032,163.5
+100,CUST0100,"Angola E-commerce Seller 100",Africa,Angola,"E-commerce Seller",B,11,6,9258,59014.62,40831.7,18182.92,1341.9,1594.29,1531.76,13715.0,0.2324,137.3
+78,CUST0078,"Kenya Cash Buyer 078",Africa,Kenya,"Cash Buyer",A,11,6,12399,68983.16,50229.8,18753.36,1789.14,1658.23,1760.0,13545.95,0.1964,164.0
+115,CUST0115,"Nigeria Cash Buyer 115",Africa,Nigeria,"Cash Buyer",B,13,8,10199,60669.69,42852.3,17817.39,1448.28,1648.21,1557.14,13163.75,0.217,156.3
+67,CUST0067,"Jordan E-commerce Seller 067","Middle East",Jordan,"E-commerce Seller",B,5,5,8579,54554.18,38812.4,15741.78,803.89,633.92,1153.02,13150.89,0.2411,107.1
+106,CUST0106,"Colombia Importer/Agent 106","South America",Colombia,Importer/Agent,B,14,9,12681,71002.26,52153.3,18848.96,1734.01,1958.55,2158.79,12997.5,0.1831,156.5
+109,CUST0109,"Chile Chain Retailer 109","South America",Chile,"Chain Retailer",B,12,8,10931,64942.16,46661.3,18280.86,1492.88,1996.04,1952.81,12839.24,0.1977,157.6
+11,CUST0011,"Nigeria Wholesaler 011",Africa,Nigeria,Wholesaler,B,7,6,10096,54590.91,38597.8,15993.11,846.09,957.86,1389.17,12799.99,0.2345,144.0
+97,CUST0097,"Morocco Importer/Agent 097",Africa,Morocco,Importer/Agent,B,9,4,10059,57635.08,40657.5,16977.58,1364.15,1333.1,1520.49,12759.79,0.2214,152.3
+58,CUST0058,"Ethiopia Wholesaler 058",Africa,Ethiopia,Wholesaler,B,11,8,13235,69985.99,51881.5,18104.49,1637.21,2143.52,1786.94,12536.92,0.1791,143.6
+120,CUST0120,"Oman Brand Owner 120","Middle East",Oman,"Brand Owner",B,10,7,12198,64601.91,46464.2,18137.71,1887.98,2518.88,1423.1,12307.68,0.1905,175.8
+54,CUST0054,"South Africa Importer/Agent 054",Africa,"South Africa",Importer/Agent,B,8,7,9755,58141.03,42069.5,16071.53,1249.98,1097.16,1524.08,12200.28,0.2098,146.3
+81,CUST0081,"Ethiopia Chain Retailer 081",Africa,Ethiopia,"Chain Retailer",B,12,5,9410,55839.41,39850.7,15988.71,1291.11,1266.66,1462.26,11968.81,0.2143,145.7
+114,CUST0114,"Ghana Chain Retailer 114",Africa,Ghana,"Chain Retailer",C,8,7,9594,55822.08,40414.4,15407.68,1112.32,943.67,1487.25,11864.48,0.2125,144.0
+96,CUST0096,"Qatar E-commerce Seller 096","Middle East",Qatar,"E-commerce Seller",B,12,9,8346,54372.71,38520.5,15852.21,1365.67,1451.51,1184.23,11850.76,0.218,129.7
+29,CUST0029,"Kenya Brand Owner 029",Africa,Kenya,"Brand Owner",C,10,8,8997,54654.14,39337.6,15316.54,1062.25,1143.3,1427.45,11683.49,0.2138,124.7
+37,CUST0037,"Tanzania Chain Retailer 037",Africa,Tanzania,"Chain Retailer",B,9,7,10983,60990.57,44774.4,16216.17,1359.34,1613.7,1590.13,11653.02,0.1911,164.6
+42,CUST0042,"Colombia Chain Retailer 042","South America",Colombia,"Chain Retailer",B,9,6,10071,64125.42,47172.8,16952.62,1835.37,1504.9,1968.72,11643.6,0.1816,186.8
+41,CUST0041,"Jordan Brand Owner 041","Middle East",Jordan,"Brand Owner",B,10,6,8657,51285.48,35769.5,15515.98,1381.59,1359.9,1176.55,11597.95,0.2261,147.5
+17,CUST0017,"Peru Trading Company 017","South America",Peru,"Trading Company",B,10,7,9820,59045.2,43200.6,15844.6,1150.67,1364.87,1734.87,11594.12,0.1964,123.8
+28,CUST0028,"Philippines Supermarket/Department Store 028",Other,Philippines,"Supermarket/Department Store",B,13,7,10402,53574.83,38656.6,14918.23,1229.47,1092.07,1279.77,11316.92,0.2112,154.6
+95,CUST0095,"Qatar Brand Owner 095","Middle East",Qatar,"Brand Owner",B,11,10,9753,56583.05,41441.1,15141.95,1359.11,1268.74,1261.55,11252.63,0.1989,133.2
+94,CUST0094,"Kenya Wholesaler 094",Africa,Kenya,Wholesaler,B,11,6,12409,62681.95,46176.1,16505.85,1900.65,1925.94,1634.33,11044.86,0.1762,182.6
+14,CUST0014,"Angola Chain Retailer 014",Africa,Angola,"Chain Retailer",B,12,8,9987,57226.59,41760.8,15465.79,1410.69,1532.08,1491.04,11032.01,0.1928,154.9
+38,CUST0038,"Qatar Supermarket/Department Store 038","Middle East",Qatar,"Supermarket/Department Store",B,13,8,11737,65377.42,48822.9,16554.52,1918.25,2159.83,1466.6,11009.83,0.1684,164.8
+70,CUST0070,"Qatar Trading Company 070","Middle East",Qatar,"Trading Company",A,8,7,9840,56210.88,41334.8,14876.08,1008.63,1634.53,1249.51,10983.38,0.1954,164.3
+82,CUST0082,"Jordan Importer/Agent 082","Middle East",Jordan,Importer/Agent,A,10,9,8590,47464.3,33888.2,13576.1,790.3,850.6,1004.54,10930.68,0.2303,129.7
+52,CUST0052,"South Africa Chain Retailer 052",Africa,"South Africa","Chain Retailer",B,9,7,8370,48678.75,34543.0,14135.75,1093.47,1068.88,1302.25,10671.18,0.2192,141.2
+74,CUST0074,"Morocco Brand Owner 074",Africa,Morocco,"Brand Owner",B,12,8,10385,54582.95,40118.0,14464.95,1223.57,1166.2,1428.03,10647.24,0.1951,134.4
+118,CUST0118,"Nigeria Wholesaler 118",Africa,Nigeria,Wholesaler,C,7,5,7520,44725.36,31062.7,13662.66,879.45,989.55,1179.61,10613.98,0.2373,148.3
+21,CUST0021,"Peru Wholesaler 021","South America",Peru,Wholesaler,B,8,6,8398,48598.16,34812.6,13785.56,932.4,864.91,1418.7,10569.58,0.2175,144.3
+25,CUST0025,"Brazil E-commerce Seller 025","South America",Brazil,"E-commerce Seller",C,10,8,8193,46040.2,32133.5,13906.7,1008.43,966.22,1383.13,10548.95,0.2291,133.9
+113,CUST0113,"Kenya Brand Owner 113",Africa,Kenya,"Brand Owner",C,10,7,8438,49445.85,35253.3,14192.55,1073.84,1310.38,1330.26,10478.16,0.2119,169.4
+35,CUST0035,"Ghana Importer/Agent 035",Africa,Ghana,Importer/Agent,B,11,7,8363,51102.81,37529.3,13573.51,1043.06,1008.92,1326.35,10195.15,0.1995,133.0
+47,CUST0047,"Jordan Cash Buyer 047","Middle East",Jordan,"Cash Buyer",A,8,5,8199,49432.16,35452.4,13979.76,1505.06,1259.95,1073.16,10141.6,0.2052,138.7
+83,CUST0083,"Kenya Cash Buyer 083",Africa,Kenya,"Cash Buyer",B,7,5,8094,46790.22,33863.0,12927.22,755.97,921.52,1220.14,10029.65,0.2144,131.0
+22,CUST0022,"Tanzania Supermarket/Department Store 022",Africa,Tanzania,"Supermarket/Department Store",A,10,7,10928,54658.2,39812.7,14845.5,1574.89,1865.5,1426.83,9978.34,0.1826,163.4
+79,CUST0079,"Tanzania Importer/Agent 079",Africa,Tanzania,Importer/Agent,C,10,6,8066,41990.8,29317.2,12673.6,825.4,748.96,1150.53,9948.69,0.2369,128.1
+104,CUST0104,"Saudi Arabia Trading Company 104","Middle East","Saudi Arabia","Trading Company",C,12,6,8385,47039.31,34010.5,13028.81,1019.37,1130.63,1050.24,9828.62,0.2089,127.1
+117,CUST0117,"South Africa Supermarket/Department Store 117",Africa,"South Africa","Supermarket/Department Store",A,8,5,7444,43076.97,29230.0,13846.97,1141.64,1790.41,1094.94,9819.95,0.228,158.3
+68,CUST0068,"Chile Cash Buyer 068","South America",Chile,"Cash Buyer",B,10,8,8685,47848.01,34533.3,13314.71,1094.6,1050.67,1465.1,9704.35,0.2028,130.9
+43,CUST0043,"Nigeria Brand Owner 043",Africa,Nigeria,"Brand Owner",C,8,7,8274,43570.36,31164.6,12405.76,843.61,801.64,1105.94,9654.57,0.2216,140.6
+7,CUST0007,"UAE Wholesaler 007","Middle East",UAE,Wholesaler,B,9,7,6985,40474.23,28281.7,12192.53,904.16,794.47,896.03,9597.78,0.2371,144.3
+63,CUST0063,"Brazil E-commerce Seller 063","South America",Brazil,"E-commerce Seller",C,10,7,7446,42759.24,30150.3,12608.94,871.86,881.48,1267.46,9588.21,0.2242,131.1
+102,CUST0102,"Ecuador Cash Buyer 102","South America",Ecuador,"Cash Buyer",C,11,7,8601,47174.8,33788.7,13386.1,893.89,1497.54,1433.29,9561.42,0.2027,139.7
+73,CUST0073,"Angola Importer/Agent 073",Africa,Angola,Importer/Agent,B,8,7,8397,47365.22,34166.9,13198.32,1316.67,1183.14,1230.15,9468.37,0.1999,179.2
+33,CUST0033,"Argentina Brand Owner 033","South America",Argentina,"Brand Owner",C,11,6,7868,46459.93,32729.9,13730.03,1346.21,1536.56,1394.0,9453.27,0.2035,163.1
+62,CUST0062,"Malaysia Brand Owner 062",Other,Malaysia,"Brand Owner",C,9,6,7048,42100.89,29762.9,12337.99,881.86,1100.96,1037.8,9317.33,0.2213,142.8
+23,CUST0023,"South Africa Trading Company 023",Africa,"South Africa","Trading Company",B,6,5,6175,38474.53,26393.3,12081.23,890.75,1003.4,960.3,9226.78,0.2398,140.8
+2,CUST0002,"Tanzania Importer/Agent 002",Africa,Tanzania,Importer/Agent,A,7,4,7369,39977.21,27910.7,12066.51,885.2,919.62,1065.97,9195.73,0.23,165.3
+26,CUST0026,"Angola Supermarket/Department Store 026",Africa,Angola,"Supermarket/Department Store",B,10,9,7871,43028.25,30386.5,12641.75,1096.88,1293.5,1154.32,9096.99,0.2114,174.0
+16,CUST0016,"Ethiopia E-commerce Seller 016",Africa,Ethiopia,"E-commerce Seller",A,9,7,8506,44791.46,32258.1,12533.36,1015.12,1312.23,1171.82,9034.2,0.2017,133.2
+50,CUST0050,"Ecuador Brand Owner 050","South America",Ecuador,"Brand Owner",B,8,6,7323,42965.1,30364.7,12600.4,1175.31,1153.05,1311.87,8960.08,0.2085,184.4
+84,CUST0084,"South Africa E-commerce Seller 084",Africa,"South Africa","E-commerce Seller",A,8,7,8269,43819.27,31888.2,11931.07,891.46,967.13,1144.07,8928.43,0.2038,145.7
+75,CUST0075,"Ecuador Brand Owner 075","South America",Ecuador,"Brand Owner",A,9,8,7574,40523.4,28795.4,11728.0,756.07,918.19,1208.17,8845.57,0.2183,142.1
+20,CUST0020,"Ecuador Wholesaler 020","South America",Ecuador,Wholesaler,B,7,6,6997,40928.37,28312.8,12615.57,1163.53,1395.38,1220.64,8836.03,0.2159,172.3
+48,CUST0048,"Nigeria E-commerce Seller 048",Africa,Nigeria,"E-commerce Seller",C,12,6,7937,41754.36,29663.4,12090.96,1024.82,1184.1,1106.37,8775.75,0.2102,140.0
+90,CUST0090,"Ecuador Wholesaler 090","South America",Ecuador,Wholesaler,C,11,9,8450,44070.18,31950.1,12120.08,1040.95,1244.91,1337.24,8497.02,0.1928,171.3
+18,CUST0018,"Angola Trading Company 018",Africa,Angola,"Trading Company",A,7,6,5749,36718.56,25841.0,10877.56,717.17,754.93,936.7,8468.81,0.2306,145.8
+80,CUST0080,"Colombia Chain Retailer 080","South America",Colombia,"Chain Retailer",C,9,7,7647,38164.71,27435.9,10728.81,531.42,645.03,1120.47,8431.91,0.2209,124.0
+71,CUST0071,"Tanzania Importer/Agent 071",Africa,Tanzania,Importer/Agent,B,8,6,5616,34845.03,23445.1,11399.93,812.63,1233.17,933.35,8420.83,0.2417,123.8
+19,CUST0019,"Brazil Wholesaler 019","South America",Brazil,Wholesaler,C,9,8,6576,37098.91,26729.9,10369.01,565.69,614.11,1117.73,8071.45,0.2176,117.4
+46,CUST0046,"Tanzania Brand Owner 046",Africa,Tanzania,"Brand Owner",C,7,6,6200,36402.82,25995.2,10407.62,694.77,710.06,958.69,8044.06,0.221,123.8
+13,CUST0013,"Angola Cash Buyer 013",Africa,Angola,"Cash Buyer",B,11,5,7278,36501.7,26079.7,10422.0,831.23,755.11,956.03,7879.6,0.2159,135.9
+34,CUST0034,"Australia Supermarket/Department Store 034",Other,Australia,"Supermarket/Department Store",B,8,7,6520,37635.68,27084.5,10551.18,865.9,942.4,943.24,7799.65,0.2072,136.7
+116,CUST0116,"Kenya Supermarket/Department Store 116",Africa,Kenya,"Supermarket/Department Store",C,8,8,6972,36894.72,26958.8,9935.92,604.82,642.29,969.26,7719.51,0.2092,130.0
+77,CUST0077,"Jordan Cash Buyer 077","Middle East",Jordan,"Cash Buyer",C,8,5,6268,38989.73,28407.4,10582.33,1039.46,1011.53,849.97,7681.34,0.197,137.1
+53,CUST0053,"Angola Importer/Agent 053",Africa,Angola,Importer/Agent,A,8,7,6180,34067.21,24629.8,9437.41,485.43,510.83,876.94,7564.12,0.222,112.6
+105,CUST0105,"Kenya Importer/Agent 105",Africa,Kenya,Importer/Agent,B,7,6,5939,32494.31,22970.4,9523.91,619.11,518.08,859.47,7527.26,0.2316,133.3
+61,CUST0061,"Kenya Brand Owner 061",Africa,Kenya,"Brand Owner",B,9,5,8477,43837.03,32521.6,11315.43,1070.36,1600.59,1132.33,7512.16,0.1714,139.7
+60,CUST0060,"UAE E-commerce Seller 060","Middle East",UAE,"E-commerce Seller",C,8,6,5560,33945.53,24427.8,9517.73,817.4,634.72,736.74,7328.88,0.2159,157.0
+45,CUST0045,"South Africa Chain Retailer 045",Africa,"South Africa","Chain Retailer",C,8,6,5912,35524.12,25221.1,10303.02,994.33,1189.45,889.99,7229.31,0.2035,137.2
+36,CUST0036,"Colombia Brand Owner 036","South America",Colombia,"Brand Owner",C,9,7,6895,37047.15,26838.3,10208.85,828.24,1133.27,1101.08,7146.25,0.1929,156.2
+4,CUST0004,"Morocco E-commerce Seller 004",Africa,Morocco,"E-commerce Seller",C,9,6,5409,30378.72,21346.8,9031.92,624.43,642.58,774.79,6990.22,0.2301,138.4
+30,CUST0030,"Morocco Chain Retailer 030",Africa,Morocco,"Chain Retailer",C,7,5,6296,34899.07,25317.1,9581.97,898.37,996.43,914.17,6773.02,0.1941,155.3
+56,CUST0056,"Tanzania Supermarket/Department Store 056",Africa,Tanzania,"Supermarket/Department Store",B,8,7,6541,35676.15,26266.9,9409.25,837.79,1071.95,937.63,6561.84,0.1839,168.3
+111,CUST0111,"Ghana E-commerce Seller 111",Africa,Ghana,"E-commerce Seller",C,5,5,5354,27854.19,19726.7,8127.49,509.39,379.13,746.85,6492.16,0.2331,151.2
+1,CUST0001,"Jordan E-commerce Seller 001","Middle East",Jordan,"E-commerce Seller",C,7,5,6768,35352.68,26383.2,8969.48,873.16,933.0,803.82,6359.45,0.1799,168.2
+108,CUST0108,"Ghana Cash Buyer 108",Africa,Ghana,"Cash Buyer",B,9,6,6325,30643.41,22308.9,8334.51,817.64,627.28,790.32,6099.32,0.199,146.5
+3,CUST0003,"Australia Wholesaler 003",Other,Australia,Wholesaler,B,7,7,5601,33413.89,25486.1,7927.79,534.11,630.54,821.37,5941.79,0.1778,135.2
+85,CUST0085,"South Africa Chain Retailer 085",Africa,"South Africa","Chain Retailer",B,6,4,3959,23010.67,15785.9,7224.77,432.32,343.48,610.99,5838.03,0.2537,151.5
+27,CUST0027,"Oman Importer/Agent 027","Middle East",Oman,Importer/Agent,C,3,3,3444,24665.62,17207.3,7458.32,699.82,619.46,504.12,5634.91,0.2285,169.4
+6,CUST0006,"Australia Wholesaler 006",Other,Australia,Wholesaler,B,6,5,5094,27930.06,19620.2,8309.86,824.09,1265.83,679.58,5540.34,0.1984,165.6
+32,CUST0032,"Peru Cash Buyer 032","South America",Peru,"Cash Buyer",B,5,5,4320,24491.95,17431.3,7060.65,521.9,576.18,768.61,5194.01,0.2121,155.5
+69,CUST0069,"Kenya Cash Buyer 069",Africa,Kenya,"Cash Buyer",C,4,3,4299,26799.03,19812.4,6986.63,709.9,798.45,704.86,4773.41,0.1781,181.7
+103,CUST0103,"Jordan Trading Company 103","Middle East",Jordan,"Trading Company",C,3,3,3329,19795.99,13740.0,6055.99,446.29,435.51,422.62,4751.58,0.24,192.1
+92,CUST0092,"Ethiopia Chain Retailer 092",Africa,Ethiopia,"Chain Retailer",B,11,6,5297,25440.23,18845.6,6594.63,590.73,612.41,677.58,4713.8,0.1853,147.7
+12,CUST0012,"Tanzania Importer/Agent 012",Africa,Tanzania,Importer/Agent,C,6,4,3627,21436.27,15483.1,5953.17,375.82,389.26,533.53,4654.64,0.2171,120.9
+24,CUST0024,"Brazil Wholesaler 024","South America",Brazil,Wholesaler,B,7,6,4358,21678.17,15712.3,5965.87,354.53,434.53,637.22,4539.56,0.2094,125.9
+44,CUST0044,"Argentina Supermarket/Department Store 044","South America",Argentina,"Supermarket/Department Store",B,5,4,4346,22054.36,16108.8,5945.56,662.22,725.87,672.55,3884.94,0.1762,155.7
+86,CUST0086,"Ecuador Chain Retailer 086","South America",Ecuador,"Chain Retailer",A,5,4,2729,14924.3,10875.1,4049.2,363.86,469.64,442.66,2773.03,0.1858,164.7
+8,CUST0008,"Chile Cash Buyer 008","South America",Chile,"Cash Buyer",A,2,2,925,5249.45,3793.4,1456.05,107.21,98.85,162.45,1087.53,0.2072,113.2

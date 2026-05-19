@@ -1,0 +1,2 @@
+order_id,outbound_no,outbound_date,customer_id,customer_name,region,order_type,item_count,total_qty,sale_amount_rmb,outbound_cost_rmb,gross_profit_rmb,capital_cost_rmb,warehouse_cost_rmb,sales_expense_rmb,net_profit_rmb,net_profit_rate,avg_inventory_age_at_sale
+473,OUT2-20260426-000473,2026-04-26,64,"Morocco Wholesaler 064",Africa,"Normal Sale",7,645,2770.5,2343.6,426.9,163.76,257.09,73.22,-67.19,-0.0243,236.43

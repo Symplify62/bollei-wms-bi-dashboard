@@ -1,5 +1,5 @@
-﻿customer_region,customer_count,sales_qty,sales_amount,sales_volume_cbm,gross_profit,net_profit
-Africa,62,562911,3189816.92,475.134,905989.12,654329.59
-South America,30,280023,1599166.63,251.966,455718.13,325491.03
-Middle East,21,184952,1076537.72,159.59,303379.62,218091.52
-Other,7,63749,356499.42,55.556,100735.32,72696.56
+customer_region,customer_count,order_count,sales_qty,sales_amount_rmb,sales_volume_cbm,gross_profit_rmb,net_profit_rmb,net_profit_rate
+Africa,62,598,562911,3189816.92,475.134,905989.12,671040.13,0.2104
+"South America",30,295,280023,1599166.63,251.975,455718.13,328494.83,0.2054
+"Middle East",21,204,186270,1084007.53,160.465,305602.63,229310.24,0.2115
+Other,7,69,62431,349029.61,54.675,98512.31,73510.8,0.2106

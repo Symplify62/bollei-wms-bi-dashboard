@@ -8,61 +8,74 @@ function parseCsv(text) {
     skipEmptyLines: true,
     transformHeader: (header) => header.trim(),
   });
-
   if (result.errors.length) {
     throw new Error(result.errors[0].message);
   }
-
   return result.data;
 }
 
-async function fetchText(fileName) {
-  const response = await fetch(`${DATA_PATH}/${fileName}`);
-  if (!response.ok) {
-    throw new Error(`无法加载 ${fileName}`);
-  }
-  return response.text();
-}
-
 async function fetchCsv(fileName) {
-  return parseCsv(await fetchText(fileName));
+  const response = await fetch(`${DATA_PATH}/${fileName}`);
+  if (!response.ok) throw new Error(`无法加载 ${fileName}`);
+  return parseCsv(await response.text());
 }
 
 export async function loadDashboardData() {
   const [
-    summary,
-    purchaseMonthly,
-    salesMonthly,
+    kpi,
     inventoryAge,
-    regionSales,
+    inventoryByProduct,
+    categorySizeColor,
+    sellThrough,
+    slowMoving,
+    inventoryAbc,
+    salesMonthly,
+    salesByRegion,
     salespersonPerformance,
+    customerProfitability,
     productProfitRanking,
-    salesProjects,
-    readmeText,
+    negativeProfitOrders,
+    orderStructure,
+    purchaseMonthly,
+    supplierInventory,
+    inventoryState,
   ] = await Promise.all([
-    fetch(`${DATA_PATH}/simulation_summary.json`).then((response) => {
-      if (!response.ok) throw new Error("无法加载 simulation_summary.json");
-      return response.json();
-    }),
-    fetchCsv("v_bi_purchase_monthly.csv"),
-    fetchCsv("v_bi_sales_monthly.csv"),
+    fetchCsv("v_bi_dashboard_kpi.csv"),
     fetchCsv("v_bi_inventory_age_bucket.csv"),
+    fetchCsv("v_bi_inventory_by_product.csv"),
+    fetchCsv("v_bi_inventory_by_category_size_color.csv"),
+    fetchCsv("v_bi_inventory_sell_through.csv"),
+    fetchCsv("v_bi_slow_moving_products.csv"),
+    fetchCsv("v_bi_inventory_abc.csv"),
+    fetchCsv("v_bi_sales_monthly.csv"),
     fetchCsv("v_bi_sales_by_region.csv"),
     fetchCsv("v_bi_salesperson_performance.csv"),
+    fetchCsv("v_bi_customer_profitability.csv"),
     fetchCsv("v_bi_product_profit_ranking.csv"),
-    fetchCsv("wms_sales_projects.csv"),
-    fetchText("database_README.txt").catch(() => ""),
+    fetchCsv("v_bi_negative_profit_orders.csv"),
+    fetchCsv("v_bi_order_structure.csv"),
+    fetchCsv("v_bi_purchase_monthly.csv"),
+    fetchCsv("v_bi_supplier_inventory.csv"),
+    fetchCsv("v_bi_inventory_state.csv"),
   ]);
 
   return {
-    summary,
-    purchaseMonthly,
-    salesMonthly,
+    kpi,
     inventoryAge,
-    regionSales,
+    inventoryByProduct,
+    categorySizeColor,
+    sellThrough,
+    slowMoving,
+    inventoryAbc,
+    salesMonthly,
+    salesByRegion,
     salespersonPerformance,
+    customerProfitability,
     productProfitRanking,
-    salesProjects,
-    readmeText,
+    negativeProfitOrders,
+    orderStructure,
+    purchaseMonthly,
+    supplierInventory,
+    inventoryState,
   };
 }

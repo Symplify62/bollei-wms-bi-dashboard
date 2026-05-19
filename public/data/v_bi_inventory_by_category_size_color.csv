@@ -1,0 +1,711 @@
+category,color,color_code,size,size_group,product_count,sku_count,inventory_qty,inventory_amount_rmb,inventory_volume_cbm,available_qty,locked_qty
+Bra,"African Print",AFR,L,"Core size",42,42,46169,166395.8,39.706,43348,2055
+Bra,"African Print",AFR,M,"Core size",41,41,41377,157531.0,36.867,39135,1660
+Bra,"African Print",AFR,S,"Core size",42,42,31695,114196.2,27.052,29900,1347
+Bra,"African Print",AFR,XL,"Plus size",42,42,30353,107957.3,26.014,28673,1214
+Bra,"African Print",AFR,XS,"Small fringe",26,26,11326,37353.4,9.624,10717,458
+Bra,"African Print",AFR,XXL,"Plus size",30,30,10669,38704.8,9.069,10101,424
+Bra,"African Print",AFR,XXS,"Small fringe",14,14,2563,9288.4,2.184,2421,110
+Bra,"African Print",AFR,XXXL,"Plus size",21,21,4783,17880.9,4.187,4538,184
+Bra,Beige,BEI,L,"Core size",52,52,71014,287644.0,59.968,67209,2753
+Bra,Beige,BEI,M,"Core size",47,47,72062,279811.1,59.516,68035,2938
+Bra,Beige,BEI,S,"Core size",50,50,50748,209861.4,42.232,48085,1947
+Bra,Beige,BEI,XL,"Plus size",42,42,39130,158351.0,31.586,37053,1543
+Bra,Beige,BEI,XS,"Small fringe",39,39,22314,88260.4,18.091,21221,756
+Bra,Beige,BEI,XXL,"Plus size",33,33,18883,71591.8,15.356,17919,690
+Bra,Beige,BEI,XXS,"Small fringe",25,25,4107,17492.3,3.418,3883,164
+Bra,Beige,BEI,XXXL,"Plus size",29,29,8516,30925.9,7.117,8054,322
+Bra,Black,BLK,L,"Core size",39,39,65849,255713.6,55.193,62375,2513
+Bra,Black,BLK,M,"Core size",41,41,72742,282317.8,59.102,69084,2600
+Bra,Black,BLK,S,"Core size",42,42,44152,173723.4,37.699,42050,1493
+Bra,Black,BLK,XL,"Plus size",32,32,31973,129447.2,27.983,30513,999
+Bra,Black,BLK,XS,"Small fringe",23,23,9874,40759.9,8.195,9465,284
+Bra,Black,BLK,XXL,"Plus size",28,28,13889,58885.2,12.02,13252,425
+Bra,Black,BLK,XXS,"Small fringe",17,17,3492,12939.5,3.17,3296,144
+Bra,Black,BLK,XXXL,"Plus size",20,20,5165,21987.7,4.266,4930,172
+Bra,Blue,BLU,L,"Core size",52,52,58743,240931.3,49.416,55885,2011
+Bra,Blue,BLU,M,"Core size",49,49,59343,234232.0,49.111,56496,2024
+Bra,Blue,BLU,S,"Core size",50,50,36553,142744.1,31.134,34701,1323
+Bra,Blue,BLU,XL,"Plus size",41,41,35110,137579.1,29.549,33103,1476
+Bra,Blue,BLU,XS,"Small fringe",34,34,12750,51106.1,10.715,12084,487
+Bra,Blue,BLU,XXL,"Plus size",34,34,13819,52846.8,11.727,13179,452
+Bra,Blue,BLU,XXS,"Small fringe",21,21,3583,13602.6,3.058,3401,126
+Bra,Blue,BLU,XXXL,"Plus size",23,23,4426,16826.6,3.941,4189,172
+Bra,Brown,BRN,L,"Core size",42,42,41439,170149.4,34.368,39453,1384
+Bra,Brown,BRN,M,"Core size",42,42,47386,186378.3,38.829,45052,1635
+Bra,Brown,BRN,S,"Core size",43,43,31372,124010.3,25.186,29842,1061
+Bra,Brown,BRN,XL,"Plus size",37,37,26622,106763.2,21.693,25384,868
+Bra,Brown,BRN,XS,"Small fringe",34,34,11368,45512.7,9.22,10849,345
+Bra,Brown,BRN,XXL,"Plus size",34,34,13053,50165.4,10.855,12357,496
+Bra,Brown,BRN,XXS,"Small fringe",27,27,3971,17040.9,3.18,3783,146
+Bra,Brown,BRN,XXXL,"Plus size",22,22,3147,12922.7,2.546,3010,106
+Bra,Burgundy,BGM,L,"Core size",44,44,43779,175350.9,37.288,41619,1568
+Bra,Burgundy,BGM,M,"Core size",41,41,47674,201552.8,40.12,45220,1732
+Bra,Burgundy,BGM,S,"Core size",42,42,29384,114141.5,24.92,27903,1046
+Bra,Burgundy,BGM,XL,"Plus size",44,44,30577,122622.8,25.821,28956,1161
+Bra,Burgundy,BGM,XS,"Small fringe",28,28,12221,44760.5,10.444,11580,456
+Bra,Burgundy,BGM,XXL,"Plus size",33,33,13939,56359.7,11.774,13232,499
+Bra,Burgundy,BGM,XXS,"Small fringe",20,20,2678,11612.0,2.275,2562,89
+Bra,Burgundy,BGM,XXXL,"Plus size",20,20,2866,12926.7,2.45,2734,98
+Bra,Floral,FLR,L,"Core size",32,32,28782,125949.4,24.527,27519,829
+Bra,Floral,FLR,M,"Core size",28,28,25743,118886.2,21.742,24574,792
+Bra,Floral,FLR,S,"Core size",29,29,18267,82762.0,16.149,17398,603
+Bra,Floral,FLR,XL,"Plus size",29,29,20113,88894.9,16.923,19180,646
+Bra,Floral,FLR,XS,"Small fringe",21,21,6754,27580.6,5.677,6430,228
+Bra,Floral,FLR,XXL,"Plus size",23,23,6112,26962.7,5.263,5809,214
+Bra,Floral,FLR,XXS,"Small fringe",15,15,1345,6197.0,1.187,1278,47
+Bra,Floral,FLR,XXXL,"Plus size",14,14,1984,8313.4,1.641,1891,68
+Bra,Green,GRN,L,"Core size",46,46,44586,187078.3,35.7,42159,1819
+Bra,Green,GRN,M,"Core size",46,46,51761,220034.1,41.283,49279,1751
+Bra,Green,GRN,S,"Core size",43,43,31805,131226.1,25.85,30182,1133
+Bra,Green,GRN,XL,"Plus size",37,37,26659,106717.7,21.658,25150,1125
+Bra,Green,GRN,XS,"Small fringe",37,37,13834,54275.5,10.703,13122,517
+Bra,Green,GRN,XXL,"Plus size",36,36,15174,61282.1,12.321,14360,597
+Bra,Green,GRN,XXS,"Small fringe",21,21,3293,15563.6,2.459,3159,93
+Bra,Green,GRN,XXXL,"Plus size",30,30,4567,20361.5,3.646,4337,160
+Bra,Grey,GRY,L,"Core size",52,52,50992,199490.2,41.627,48357,1852
+Bra,Grey,GRY,M,"Core size",54,54,64055,256242.8,51.611,60768,2402
+Bra,Grey,GRY,S,"Core size",47,47,33277,127145.5,27.646,31468,1341
+Bra,Grey,GRY,XL,"Plus size",52,52,35196,136516.0,28.252,33325,1334
+Bra,Grey,GRY,XS,"Small fringe",39,39,13572,56069.2,11.328,12860,503
+Bra,Grey,GRY,XXL,"Plus size",38,38,14114,59207.6,11.794,13451,465
+Bra,Grey,GRY,XXS,"Small fringe",28,28,3898,15163.8,3.27,3713,133
+Bra,Grey,GRY,XXXL,"Plus size",24,24,4587,18385.4,4.008,4345,177
+Bra,Leopard,LEO,L,"Core size",43,43,39113,164747.8,33.175,37247,1310
+Bra,Leopard,LEO,M,"Core size",48,48,45933,203637.9,38.18,43657,1626
+Bra,Leopard,LEO,S,"Core size",46,46,29217,136232.6,24.533,27821,972
+Bra,Leopard,LEO,XL,"Plus size",43,43,27166,113912.3,22.313,25784,994
+Bra,Leopard,LEO,XS,"Small fringe",39,39,12512,55189.4,10.466,11897,445
+Bra,Leopard,LEO,XXL,"Plus size",36,36,13342,59422.1,10.926,12700,439
+Bra,Leopard,LEO,XXS,"Small fringe",27,27,3634,16715.4,2.965,3469,123
+Bra,Leopard,LEO,XXXL,"Plus size",29,29,5162,22877.9,4.154,4907,185
+Bra,"Mixed Print",MIX,L,"Core size",37,37,29591,128838.4,25.272,28021,1146
+Bra,"Mixed Print",MIX,M,"Core size",38,38,29556,127959.7,24.115,27909,1208
+Bra,"Mixed Print",MIX,S,"Core size",34,34,20205,83610.6,17.105,18995,942
+Bra,"Mixed Print",MIX,XL,"Plus size",36,36,20029,87406.1,17.035,18972,780
+Bra,"Mixed Print",MIX,XS,"Small fringe",29,29,8566,35527.3,7.062,8050,397
+Bra,"Mixed Print",MIX,XXL,"Plus size",31,31,10056,41025.1,8.601,9497,419
+Bra,"Mixed Print",MIX,XXS,"Small fringe",16,16,1924,7227.6,1.582,1837,65
+Bra,"Mixed Print",MIX,XXXL,"Plus size",20,20,2242,10088.1,1.774,2129,83
+Bra,Nude,NUD,L,"Core size",43,43,53500,223826.0,45.887,50691,2056
+Bra,Nude,NUD,M,"Core size",43,43,52610,216625.5,45.466,49979,1881
+Bra,Nude,NUD,S,"Core size",39,39,37769,151375.1,33.085,35669,1555
+Bra,Nude,NUD,XL,"Plus size",37,37,32587,136995.6,27.871,30920,1186
+Bra,Nude,NUD,XS,"Small fringe",33,33,13609,59976.6,11.86,12955,467
+Bra,Nude,NUD,XXL,"Plus size",34,34,16511,72593.5,14.332,15679,597
+Bra,Nude,NUD,XXS,"Small fringe",24,24,4589,21509.5,4.067,4374,156
+Bra,Nude,NUD,XXXL,"Plus size",28,28,5328,21436.2,4.446,5076,182
+Bra,Orange,ORG,L,"Core size",41,41,42248,171408.0,36.279,40112,1506
+Bra,Orange,ORG,M,"Core size",39,39,41202,165629.7,36.223,39056,1523
+Bra,Orange,ORG,S,"Core size",37,37,24182,97556.1,20.792,23038,808
+Bra,Orange,ORG,XL,"Plus size",30,30,22768,95162.1,19.875,21686,769
+Bra,Orange,ORG,XS,"Small fringe",24,24,8621,35087.7,7.119,8193,305
+Bra,Orange,ORG,XXL,"Plus size",25,25,7242,32342.4,6.263,6877,262
+Bra,Orange,ORG,XXS,"Small fringe",17,17,2199,7932.0,1.944,2085,85
+Bra,Orange,ORG,XXXL,"Plus size",19,19,2293,9425.9,1.892,2177,84
+Bra,Pink,PNK,L,"Core size",53,53,54323,200309.5,42.941,51494,2017
+Bra,Pink,PNK,M,"Core size",54,54,67759,251079.8,53.726,63986,2781
+Bra,Pink,PNK,S,"Core size",52,52,38721,144470.6,30.721,36717,1454
+Bra,Pink,PNK,XL,"Plus size",46,46,32710,121532.3,26.119,31071,1142
+Bra,Pink,PNK,XS,"Small fringe",35,35,14275,50104.2,11.656,13553,517
+Bra,Pink,PNK,XXL,"Plus size",38,38,14825,54129.8,11.744,13994,608
+Bra,Pink,PNK,XXS,"Small fringe",30,30,4453,15939.1,3.602,4178,212
+Bra,Pink,PNK,XXXL,"Plus size",30,30,6130,20887.8,4.937,5827,217
+Bra,Purple,PUR,L,"Core size",49,49,47734,205334.1,38.13,45345,1721
+Bra,Purple,PUR,M,"Core size",49,49,48793,217988.6,39.613,46206,1850
+Bra,Purple,PUR,S,"Core size",50,50,41338,183316.8,33.731,39243,1479
+Bra,Purple,PUR,XL,"Plus size",44,44,33947,152135.5,27.004,32239,1205
+Bra,Purple,PUR,XS,"Small fringe",39,39,13813,56780.6,11.343,13186,433
+Bra,Purple,PUR,XXL,"Plus size",44,44,17149,73822.3,14.505,16317,595
+Bra,Purple,PUR,XXS,"Small fringe",21,21,2859,12663.8,2.312,2713,103
+Bra,Purple,PUR,XXXL,"Plus size",34,34,6231,26491.9,5.065,5931,215
+Bra,Red,RED,L,"Core size",46,46,46832,182165.3,38.433,44581,1579
+Bra,Red,RED,M,"Core size",50,50,59580,226254.2,49.557,56385,2289
+Bra,Red,RED,S,"Core size",44,44,32839,126712.2,26.482,31113,1240
+Bra,Red,RED,XL,"Plus size",48,48,30850,114611.4,25.678,29265,1145
+Bra,Red,RED,XS,"Small fringe",39,39,13903,53018.6,11.438,13293,414
+Bra,Red,RED,XXL,"Plus size",36,36,14817,57059.6,12.33,13917,683
+Bra,Red,RED,XXS,"Small fringe",21,21,3523,13127.5,3.03,3326,148
+Bra,Red,RED,XXXL,"Plus size",22,22,4926,19850.5,4.105,4655,199
+Bra,White,WHT,L,"Core size",49,49,72499,309847.8,64.517,68418,2989
+Bra,White,WHT,M,"Core size",50,50,69667,290546.2,60.236,66017,2671
+Bra,White,WHT,S,"Core size",38,38,42539,168200.5,37.27,40107,1812
+Bra,White,WHT,XL,"Plus size",41,41,37204,148002.5,32.462,35198,1412
+Bra,White,WHT,XS,"Small fringe",31,31,16678,66624.6,14.771,15863,578
+Bra,White,WHT,XXL,"Plus size",37,37,19902,87077.5,17.615,18970,660
+Bra,White,WHT,XXS,"Small fringe",27,27,6093,23890.3,5.403,5781,228
+Bra,White,WHT,XXXL,"Plus size",28,28,6551,27080.1,5.975,6226,236
+Bra,Yellow,YLW,L,"Core size",47,47,52953,205211.2,45.757,50310,1892
+Bra,Yellow,YLW,M,"Core size",42,42,49443,195926.9,41.373,47000,1681
+Bra,Yellow,YLW,S,"Core size",42,42,37146,150655.6,32.847,35292,1330
+Bra,Yellow,YLW,XL,"Plus size",42,42,36716,140114.0,31.663,34810,1374
+Bra,Yellow,YLW,XS,"Small fringe",40,40,16064,63185.4,13.612,15222,634
+Bra,Yellow,YLW,XXL,"Plus size",40,40,17973,71250.2,15.551,17064,658
+Bra,Yellow,YLW,XXS,"Small fringe",25,25,4077,15554.3,3.473,3891,134
+Bra,Yellow,YLW,XXXL,"Plus size",32,32,7488,31428.7,6.502,7132,258
+Panty,"African Print",AFR,L,"Core size",25,25,28965,102760.3,6.093,27275,1268
+Panty,"African Print",AFR,M,"Core size",25,25,32670,111524.5,6.736,30765,1361
+Panty,"African Print",AFR,S,"Core size",23,23,23956,87073.1,5.04,22644,956
+Panty,"African Print",AFR,XL,"Plus size",24,24,20905,72212.6,4.299,19840,790
+Panty,"African Print",AFR,XS,"Small fringe",20,20,8534,32099.5,1.691,8054,339
+Panty,"African Print",AFR,XXL,"Plus size",19,19,8344,28646.6,1.705,7944,288
+Panty,"African Print",AFR,XXS,"Small fringe",12,12,2341,7846.1,0.496,2220,84
+Panty,"African Print",AFR,XXXL,"Plus size",13,13,3862,12222.1,0.803,3644,159
+Panty,Beige,BEI,L,"Core size",22,22,31144,112959.9,6.196,29495,1152
+Panty,Beige,BEI,M,"Core size",24,24,33374,127613.0,6.756,31832,1070
+Panty,Beige,BEI,S,"Core size",20,20,22825,82200.7,4.655,21712,801
+Panty,Beige,BEI,XL,"Plus size",21,21,21362,76309.5,4.467,20304,760
+Panty,Beige,BEI,XS,"Small fringe",18,18,9346,34618.7,1.905,8828,385
+Panty,Beige,BEI,XXL,"Plus size",19,19,12558,46477.2,2.525,11927,456
+Panty,Beige,BEI,XXS,"Small fringe",8,8,1353,5244.6,0.286,1290,44
+Panty,Beige,BEI,XXXL,"Plus size",16,16,5223,17543.3,1.062,4957,190
+Panty,Black,BLK,L,"Core size",12,12,16126,63515.5,3.431,15327,570
+Panty,Black,BLK,M,"Core size",13,13,22505,71175.5,4.585,21315,917
+Panty,Black,BLK,S,"Core size",10,10,15264,48148.9,2.995,14603,480
+Panty,Black,BLK,XL,"Plus size",13,13,16656,50572.8,3.144,15908,544
+Panty,Black,BLK,XS,"Small fringe",8,8,3685,11543.7,0.752,3517,121
+Panty,Black,BLK,XXL,"Plus size",9,9,5406,16863.7,1.089,5178,158
+Panty,Black,BLK,XXS,"Small fringe",3,3,632,2576.6,0.133,600,23
+Panty,Black,BLK,XXXL,"Plus size",7,7,1679,5960.8,0.334,1591,64
+Panty,Blue,BLU,L,"Core size",29,29,27588,118694.8,6.699,26102,1085
+Panty,Blue,BLU,M,"Core size",29,29,32393,141389.8,7.769,30700,1201
+Panty,Blue,BLU,S,"Core size",27,27,20326,88864.0,4.858,19246,761
+Panty,Blue,BLU,XL,"Plus size",24,24,15445,65136.8,3.767,14652,584
+Panty,Blue,BLU,XS,"Small fringe",23,23,9677,37608.7,2.185,9203,350
+Panty,Blue,BLU,XXL,"Plus size",21,21,8405,34537.5,1.818,8050,237
+Panty,Blue,BLU,XXS,"Small fringe",12,12,1633,6928.5,0.349,1553,62
+Panty,Blue,BLU,XXXL,"Plus size",13,13,2419,12091.8,0.578,2291,99
+Panty,Brown,BRN,L,"Core size",18,18,30269,98702.8,6.804,28604,1220
+Panty,Brown,BRN,M,"Core size",18,18,27020,90889.8,6.183,25510,1102
+Panty,Brown,BRN,S,"Core size",16,16,19002,61051.5,4.268,18024,698
+Panty,Brown,BRN,XL,"Plus size",17,17,13416,49295.8,3.035,12612,601
+Panty,Brown,BRN,XS,"Small fringe",12,12,5031,17600.7,1.198,4754,206
+Panty,Brown,BRN,XXL,"Plus size",13,13,6050,22371.1,1.293,5779,174
+Panty,Brown,BRN,XXS,"Small fringe",7,7,1501,4213.4,0.357,1423,57
+Panty,Brown,BRN,XXXL,"Plus size",7,7,1181,4193.6,0.258,1121,41
+Panty,Burgundy,BGM,L,"Core size",19,19,23049,88346.8,5.018,21815,908
+Panty,Burgundy,BGM,M,"Core size",20,20,31597,127165.2,6.792,29666,1382
+Panty,Burgundy,BGM,S,"Core size",22,22,23147,84551.6,5.037,21808,974
+Panty,Burgundy,BGM,XL,"Plus size",15,15,12729,53293.6,2.94,12051,495
+Panty,Burgundy,BGM,XS,"Small fringe",13,13,6327,21771.4,1.482,6030,209
+Panty,Burgundy,BGM,XXL,"Plus size",16,16,9540,31039.0,2.115,8969,441
+Panty,Burgundy,BGM,XXS,"Small fringe",12,12,1877,7472.1,0.401,1772,74
+Panty,Burgundy,BGM,XXXL,"Plus size",6,6,1594,5438.2,0.369,1510,61
+Panty,Floral,FLR,L,"Core size",23,23,28470,102499.1,5.838,27254,824
+Panty,Floral,FLR,M,"Core size",24,24,33953,121069.4,6.729,32168,1274
+Panty,Floral,FLR,S,"Core size",22,22,13725,48900.2,2.929,12989,531
+Panty,Floral,FLR,XL,"Plus size",20,20,18552,62051.4,3.682,17531,738
+Panty,Floral,FLR,XS,"Small fringe",18,18,7098,26647.5,1.488,6742,249
+Panty,Floral,FLR,XXL,"Plus size",18,18,8721,30500.2,1.767,8275,332
+Panty,Floral,FLR,XXS,"Small fringe",13,13,2363,9233.5,0.498,2246,86
+Panty,Floral,FLR,XXXL,"Plus size",12,12,2554,8998.4,0.489,2435,77
+Panty,Green,GRN,L,"Core size",22,22,29710,109147.7,5.958,28086,1186
+Panty,Green,GRN,M,"Core size",21,21,27720,101663.4,5.68,26429,875
+Panty,Green,GRN,S,"Core size",21,21,19321,71528.5,3.935,18413,645
+Panty,Green,GRN,XL,"Plus size",19,19,15102,58809.4,3.029,14320,585
+Panty,Green,GRN,XS,"Small fringe",18,18,6192,24465.9,1.206,5842,255
+Panty,Green,GRN,XXL,"Plus size",17,17,6532,24325.2,1.262,6199,254
+Panty,Green,GRN,XXS,"Small fringe",12,12,2245,7675.6,0.429,2145,69
+Panty,Green,GRN,XXXL,"Plus size",13,13,2725,10229.9,0.532,2577,106
+Panty,Grey,GRY,L,"Core size",21,21,24813,91315.0,5.435,23469,943
+Panty,Grey,GRY,M,"Core size",19,19,28261,101270.4,6.42,26930,970
+Panty,Grey,GRY,S,"Core size",17,17,16512,59474.5,3.64,15698,568
+Panty,Grey,GRY,XL,"Plus size",19,19,18065,68153.8,4.126,17018,757
+Panty,Grey,GRY,XS,"Small fringe",13,13,4935,21410.2,1.093,4647,222
+Panty,Grey,GRY,XXL,"Plus size",16,16,8392,29295.0,2.004,7931,323
+Panty,Grey,GRY,XXS,"Small fringe",7,7,1420,5661.5,0.331,1344,54
+Panty,Grey,GRY,XXXL,"Plus size",12,12,2786,9855.9,0.648,2649,96
+Panty,Leopard,LEO,L,"Core size",26,26,38143,142970.6,8.931,36118,1403
+Panty,Leopard,LEO,M,"Core size",25,25,43071,153904.3,8.959,40912,1565
+Panty,Leopard,LEO,S,"Core size",26,26,27317,102011.6,6.189,25836,1080
+Panty,Leopard,LEO,XL,"Plus size",22,22,17966,69943.9,4.171,17052,631
+Panty,Leopard,LEO,XS,"Small fringe",18,18,7930,28865.0,1.787,7514,304
+Panty,Leopard,LEO,XXL,"Plus size",18,18,10061,34242.1,2.326,9531,390
+Panty,Leopard,LEO,XXS,"Small fringe",7,7,1013,4458.2,0.201,971,29
+Panty,Leopard,LEO,XXXL,"Plus size",13,13,4263,15239.9,0.903,4067,137
+Panty,"Mixed Print",MIX,L,"Core size",25,25,41579,153273.0,9.318,39300,1642
+Panty,"Mixed Print",MIX,M,"Core size",24,24,35042,150814.8,7.765,33361,1242
+Panty,"Mixed Print",MIX,S,"Core size",22,22,24730,92886.0,5.488,23325,1024
+Panty,"Mixed Print",MIX,XL,"Plus size",22,22,16740,67385.0,3.597,15908,608
+Panty,"Mixed Print",MIX,XS,"Small fringe",15,15,11449,36071.8,2.531,10829,425
+Panty,"Mixed Print",MIX,XXL,"Plus size",16,16,6039,24232.0,1.339,5695,253
+Panty,"Mixed Print",MIX,XXS,"Small fringe",14,14,2999,11330.1,0.649,2829,122
+Panty,"Mixed Print",MIX,XXXL,"Plus size",14,14,3369,12360.7,0.794,3166,157
+Panty,Nude,NUD,L,"Core size",16,16,16619,62720.7,4.483,15834,522
+Panty,Nude,NUD,M,"Core size",13,13,13700,61977.5,3.477,12909,564
+Panty,Nude,NUD,S,"Core size",14,14,10405,39401.8,2.815,9919,325
+Panty,Nude,NUD,XL,"Plus size",13,13,10226,39789.8,2.579,9725,354
+Panty,Nude,NUD,XS,"Small fringe",13,13,4632,17874.5,1.207,4438,135
+Panty,Nude,NUD,XXL,"Plus size",10,10,4609,18648.1,1.25,4373,169
+Panty,Nude,NUD,XXS,"Small fringe",6,6,715,3056.5,0.198,682,24
+Panty,Nude,NUD,XXXL,"Plus size",6,6,1597,4820.2,0.416,1526,48
+Panty,Orange,ORG,L,"Core size",22,22,22991,77106.1,5.092,21756,925
+Panty,Orange,ORG,M,"Core size",30,30,36412,125733.1,8.041,34455,1426
+Panty,Orange,ORG,S,"Core size",25,25,20443,70574.8,4.521,19450,697
+Panty,Orange,ORG,XL,"Plus size",25,25,17046,59882.2,3.812,16165,634
+Panty,Orange,ORG,XS,"Small fringe",23,23,10111,36221.0,2.238,9629,337
+Panty,Orange,ORG,XXL,"Plus size",14,14,5343,17687.5,1.151,5050,206
+Panty,Orange,ORG,XXS,"Small fringe",13,13,2789,8595.3,0.6,2675,78
+Panty,Orange,ORG,XXXL,"Plus size",18,18,3998,13879.1,0.814,3798,144
+Panty,Pink,PNK,L,"Core size",23,23,39105,147483.8,8.265,36939,1693
+Panty,Pink,PNK,M,"Core size",23,23,40367,190792.5,8.431,38217,1553
+Panty,Pink,PNK,S,"Core size",19,19,16987,77179.5,3.567,16108,625
+Panty,Pink,PNK,XL,"Plus size",20,20,15519,69598.2,3.289,14640,657
+Panty,Pink,PNK,XS,"Small fringe",20,20,11220,48371.5,2.397,10647,415
+Panty,Pink,PNK,XXL,"Plus size",15,15,8847,34589.4,1.856,8356,353
+Panty,Pink,PNK,XXS,"Small fringe",13,13,2864,11813.9,0.603,2720,97
+Panty,Pink,PNK,XXXL,"Plus size",12,12,3346,13143.8,0.719,3155,145
+Panty,Purple,PUR,L,"Core size",19,19,18200,62761.8,4.429,17227,704
+Panty,Purple,PUR,M,"Core size",20,20,27175,98625.1,6.416,25687,1132
+Panty,Purple,PUR,S,"Core size",19,19,14872,55963.6,3.51,14092,587
+Panty,Purple,PUR,XL,"Plus size",17,17,14392,53447.3,3.287,13648,564
+Panty,Purple,PUR,XS,"Small fringe",16,16,5758,20324.4,1.338,5420,245
+Panty,Purple,PUR,XXL,"Plus size",16,16,5519,21735.8,1.309,5190,248
+Panty,Purple,PUR,XXS,"Small fringe",11,11,2290,8367.2,0.537,2186,72
+Panty,Purple,PUR,XXXL,"Plus size",10,10,2282,9620.3,0.506,2153,95
+Panty,Red,RED,L,"Core size",23,23,27504,113781.5,5.595,26082,998
+Panty,Red,RED,M,"Core size",24,24,31675,131098.5,6.596,30082,1105
+Panty,Red,RED,S,"Core size",23,23,17290,72823.0,3.663,16382,660
+Panty,Red,RED,XL,"Plus size",22,22,18404,76033.9,3.785,17428,687
+Panty,Red,RED,XS,"Small fringe",16,16,7717,32127.4,1.714,7263,331
+Panty,Red,RED,XXL,"Plus size",20,20,8376,35781.6,1.803,7986,279
+Panty,Red,RED,XXS,"Small fringe",11,11,2347,9723.8,0.519,2226,90
+Panty,Red,RED,XXXL,"Plus size",12,12,2366,9605.0,0.504,2265,64
+Panty,White,WHT,L,"Core size",17,17,25266,86805.6,5.856,23776,1098
+Panty,White,WHT,M,"Core size",16,16,23213,87066.7,4.874,21901,994
+Panty,White,WHT,S,"Core size",13,13,14951,54663.0,3.367,14137,612
+Panty,White,WHT,XL,"Plus size",13,13,14437,49298.3,3.104,13593,642
+Panty,White,WHT,XS,"Small fringe",8,8,4567,16841.2,1.038,4305,197
+Panty,White,WHT,XXL,"Plus size",13,13,7696,27218.6,1.72,7247,332
+Panty,White,WHT,XXS,"Small fringe",11,11,1941,6781.2,0.423,1849,64
+Panty,White,WHT,XXXL,"Plus size",11,11,2617,8736.6,0.558,2475,100
+Panty,Yellow,YLW,L,"Core size",21,21,26448,102762.6,5.83,25106,943
+Panty,Yellow,YLW,M,"Core size",21,21,24978,98754.9,5.63,23815,771
+Panty,Yellow,YLW,S,"Core size",17,17,16855,70272.6,3.663,15980,627
+Panty,Yellow,YLW,XL,"Plus size",19,19,14198,56668.5,3.297,13471,530
+Panty,Yellow,YLW,XS,"Small fringe",15,15,6061,26465.8,1.416,5746,229
+Panty,Yellow,YLW,XXL,"Plus size",18,18,8420,33828.9,1.901,8039,245
+Panty,Yellow,YLW,XXS,"Small fringe",12,12,1784,7673.3,0.433,1721,41
+Panty,Yellow,YLW,XXXL,"Plus size",8,8,1736,7807.8,0.383,1643,65
+Set,"African Print",AFR,L,"Core size",15,15,14413,57715.6,18.196,13367,802
+Set,"African Print",AFR,M,"Core size",15,15,18275,74591.7,25.13,17160,870
+Set,"African Print",AFR,S,"Core size",14,14,9455,39606.9,12.151,8843,464
+Set,"African Print",AFR,XL,"Plus size",13,13,8364,30978.4,10.423,7859,363
+Set,"African Print",AFR,XS,"Small fringe",8,8,2544,10635.0,3.471,2380,125
+Set,"African Print",AFR,XXL,"Plus size",9,9,3188,12695.4,4.5,2988,151
+Set,"African Print",AFR,XXS,"Small fringe",4,4,619,2562.7,0.817,585,23
+Set,"African Print",AFR,XXXL,"Plus size",7,7,870,3300.3,1.242,813,45
+Set,Beige,BEI,L,"Core size",16,16,17861,76612.1,24.298,16823,788
+Set,Beige,BEI,M,"Core size",18,18,26287,109376.2,35.294,24872,1040
+Set,Beige,BEI,S,"Core size",16,16,15085,63439.2,20.202,14341,519
+Set,Beige,BEI,XL,"Plus size",13,13,10513,44954.9,14.135,9937,422
+Set,Beige,BEI,XS,"Small fringe",8,8,3038,12678.7,4.04,2888,107
+Set,Beige,BEI,XXL,"Plus size",10,10,4407,17913.1,5.673,4161,182
+Set,Beige,BEI,XXS,"Small fringe",7,7,1508,6403.5,2.132,1421,66
+Set,Beige,BEI,XXXL,"Plus size",8,8,1552,5589.2,2.083,1473,58
+Set,Black,BLK,L,"Core size",19,19,28016,114012.2,38.495,26545,1058
+Set,Black,BLK,M,"Core size",22,22,35053,145215.8,46.969,33179,1347
+Set,Black,BLK,S,"Core size",19,19,21325,84720.9,28.46,20201,841
+Set,Black,BLK,XL,"Plus size",18,18,16478,64198.0,22.284,15707,536
+Set,Black,BLK,XS,"Small fringe",15,15,9636,38288.3,13.686,9230,264
+Set,Black,BLK,XXL,"Plus size",10,10,4525,19852.3,6.104,4248,213
+Set,Black,BLK,XXS,"Small fringe",9,9,1840,6483.6,2.582,1752,64
+Set,Black,BLK,XXXL,"Plus size",9,9,1895,7399.9,2.35,1804,64
+Set,Blue,BLU,L,"Core size",22,22,27364,114174.4,35.197,25803,1171
+Set,Blue,BLU,M,"Core size",22,22,28294,113103.4,39.679,26778,1124
+Set,Blue,BLU,S,"Core size",22,22,20469,81610.3,29.815,19350,810
+Set,Blue,BLU,XL,"Plus size",22,22,18328,74003.8,24.027,17314,762
+Set,Blue,BLU,XS,"Small fringe",15,15,6924,26698.8,9.042,6530,289
+Set,Blue,BLU,XXL,"Plus size",19,19,6424,29196.6,8.579,6041,283
+Set,Blue,BLU,XXS,"Small fringe",9,9,848,3450.2,1.054,809,31
+Set,Blue,BLU,XXXL,"Plus size",13,13,1683,7147.1,2.062,1584,72
+Set,Brown,BRN,L,"Core size",22,22,22961,92446.5,31.481,21789,819
+Set,Brown,BRN,M,"Core size",19,19,22183,93603.7,28.721,20941,906
+Set,Brown,BRN,S,"Core size",20,20,15307,57073.8,20.69,14510,569
+Set,Brown,BRN,XL,"Plus size",16,16,13152,47625.8,18.896,12458,495
+Set,Brown,BRN,XS,"Small fringe",17,17,7772,31613.1,9.372,7384,285
+Set,Brown,BRN,XXL,"Plus size",15,15,6037,23391.9,8.234,5763,186
+Set,Brown,BRN,XXS,"Small fringe",10,10,1386,5066.7,1.938,1309,61
+Set,Brown,BRN,XXXL,"Plus size",10,10,1475,6535.2,1.825,1403,51
+Set,Burgundy,BGM,L,"Core size",17,17,25401,105922.5,33.488,24061,940
+Set,Burgundy,BGM,M,"Core size",18,18,25798,114795.7,31.927,24486,949
+Set,Burgundy,BGM,S,"Core size",11,11,10373,50781.6,13.968,9807,426
+Set,Burgundy,BGM,XL,"Plus size",15,15,16108,64775.8,20.372,15281,594
+Set,Burgundy,BGM,XS,"Small fringe",14,14,9003,36210.4,12.508,8566,306
+Set,Burgundy,BGM,XXL,"Plus size",13,13,8513,31838.2,11.012,7992,395
+Set,Burgundy,BGM,XXS,"Small fringe",6,6,1530,5634.5,2.435,1441,57
+Set,Burgundy,BGM,XXXL,"Plus size",11,11,3136,13047.7,4.482,2943,140
+Set,Floral,FLR,L,"Core size",17,17,14442,62193.1,17.036,13640,580
+Set,Floral,FLR,M,"Core size",17,17,16931,70150.8,21.176,15883,785
+Set,Floral,FLR,S,"Core size",14,14,7666,31755.6,9.648,7261,293
+Set,Floral,FLR,XL,"Plus size",19,19,11684,47566.7,14.599,11030,476
+Set,Floral,FLR,XS,"Small fringe",13,13,4173,18184.6,5.23,3926,187
+Set,Floral,FLR,XXL,"Plus size",14,14,4746,20260.8,6.312,4463,213
+Set,Floral,FLR,XXS,"Small fringe",9,9,1051,4567.6,1.267,996,43
+Set,Floral,FLR,XXXL,"Plus size",11,11,1883,7383.3,2.309,1774,88
+Set,Green,GRN,L,"Core size",17,17,12154,48189.9,17.216,11444,521
+Set,Green,GRN,M,"Core size",18,18,19293,77665.0,25.451,18211,784
+Set,Green,GRN,S,"Core size",16,16,11853,48664.2,16.851,11241,430
+Set,Green,GRN,XL,"Plus size",16,16,10326,40206.3,14.861,9850,330
+Set,Green,GRN,XS,"Small fringe",15,15,4269,18877.2,5.282,4060,147
+Set,Green,GRN,XXL,"Plus size",13,13,5509,24939.7,7.253,5289,161
+Set,Green,GRN,XXS,"Small fringe",10,10,1407,5672.6,1.996,1330,56
+Set,Green,GRN,XXXL,"Plus size",10,10,1858,7147.2,2.608,1749,84
+Set,Grey,GRY,L,"Core size",15,15,11268,50432.1,13.503,10654,444
+Set,Grey,GRY,M,"Core size",22,22,27283,122744.2,32.579,25758,1106
+Set,Grey,GRY,S,"Core size",14,14,9497,40238.7,11.277,8948,419
+Set,Grey,GRY,XL,"Plus size",19,19,14653,67760.2,17.837,13807,626
+Set,Grey,GRY,XS,"Small fringe",16,16,6041,25590.9,7.339,5747,205
+Set,Grey,GRY,XXL,"Plus size",15,15,5994,26573.1,6.867,5661,238
+Set,Grey,GRY,XXS,"Small fringe",10,10,1184,5061.7,1.452,1135,37
+Set,Grey,GRY,XXXL,"Plus size",8,8,1640,7821.8,1.795,1559,55
+Set,Leopard,LEO,L,"Core size",16,16,13775,58095.9,18.28,12981,580
+Set,Leopard,LEO,M,"Core size",15,15,16317,74576.5,21.859,15578,513
+Set,Leopard,LEO,S,"Core size",16,16,11548,49930.1,15.853,10978,406
+Set,Leopard,LEO,XL,"Plus size",17,17,12227,51857.0,16.224,11576,459
+Set,Leopard,LEO,XS,"Small fringe",14,14,4880,23643.8,6.221,4599,219
+Set,Leopard,LEO,XXL,"Plus size",11,11,4419,18939.9,5.806,4154,200
+Set,Leopard,LEO,XXS,"Small fringe",11,11,1695,7500.1,2.26,1616,56
+Set,Leopard,LEO,XXXL,"Plus size",11,11,1789,8770.3,2.529,1679,86
+Set,"Mixed Print",MIX,L,"Core size",20,20,23796,86885.8,37.035,22670,784
+Set,"Mixed Print",MIX,M,"Core size",21,21,20016,78683.3,27.313,18902,821
+Set,"Mixed Print",MIX,S,"Core size",18,18,11589,46272.0,16.031,10999,440
+Set,"Mixed Print",MIX,XL,"Plus size",17,17,13045,53959.8,18.324,12326,539
+Set,"Mixed Print",MIX,XS,"Small fringe",19,19,8420,31287.2,12.875,7955,336
+Set,"Mixed Print",MIX,XXL,"Plus size",17,17,7197,28734.4,10.319,6886,218
+Set,"Mixed Print",MIX,XXS,"Small fringe",8,8,1034,4287.8,1.597,977,42
+Set,"Mixed Print",MIX,XXXL,"Plus size",14,14,2951,11432.5,4.428,2802,114
+Set,Nude,NUD,L,"Core size",24,24,38353,163702.4,49.775,36209,1568
+Set,Nude,NUD,M,"Core size",27,27,39082,168235.0,51.486,37108,1427
+Set,Nude,NUD,S,"Core size",24,24,28517,117668.2,37.096,26973,1121
+Set,Nude,NUD,XL,"Plus size",21,21,20124,85254.3,26.995,19006,846
+Set,Nude,NUD,XS,"Small fringe",25,25,12636,54713.8,16.636,11883,553
+Set,Nude,NUD,XXL,"Plus size",20,20,11437,47883.3,15.526,10800,492
+Set,Nude,NUD,XXS,"Small fringe",11,11,2318,10325.2,2.918,2198,89
+Set,Nude,NUD,XXXL,"Plus size",16,16,4701,19572.8,6.125,4436,192
+Set,Orange,ORG,L,"Core size",21,21,30494,117543.1,42.18,28893,1160
+Set,Orange,ORG,M,"Core size",20,20,33848,135096.6,46.728,32117,1231
+Set,Orange,ORG,S,"Core size",21,21,19244,81800.4,23.119,18118,809
+Set,Orange,ORG,XL,"Plus size",20,20,15481,68363.1,17.896,14597,635
+Set,Orange,ORG,XS,"Small fringe",14,14,6055,29984.2,6.918,5709,263
+Set,Orange,ORG,XXL,"Plus size",16,16,6635,27260.7,8.467,6283,263
+Set,Orange,ORG,XXS,"Small fringe",10,10,1464,7363.6,1.665,1363,77
+Set,Orange,ORG,XXXL,"Plus size",10,10,1758,8891.6,1.945,1673,56
+Set,Pink,PNK,L,"Core size",23,23,22567,97554.6,30.458,21357,852
+Set,Pink,PNK,M,"Core size",22,22,26588,118162.5,35.827,25155,1064
+Set,Pink,PNK,S,"Core size",20,20,14844,62891.3,20.165,14032,596
+Set,Pink,PNK,XL,"Plus size",18,18,13272,56911.4,18.172,12643,448
+Set,Pink,PNK,XS,"Small fringe",15,15,5335,21259.9,7.394,5084,181
+Set,Pink,PNK,XXL,"Plus size",18,18,6700,28387.7,9.324,6344,264
+Set,Pink,PNK,XXS,"Small fringe",12,12,1756,6038.7,2.489,1655,74
+Set,Pink,PNK,XXXL,"Plus size",11,11,2008,7731.5,2.923,1908,72
+Set,Purple,PUR,L,"Core size",12,12,9711,32811.9,10.783,9187,379
+Set,Purple,PUR,M,"Core size",14,14,15722,52592.9,19.527,14870,629
+Set,Purple,PUR,S,"Core size",14,14,10473,35360.7,12.828,9850,459
+Set,Purple,PUR,XL,"Plus size",11,11,5947,23355.0,7.328,5621,241
+Set,Purple,PUR,XS,"Small fringe",11,11,3579,12430.1,4.041,3405,121
+Set,Purple,PUR,XXL,"Plus size",9,9,3160,12712.6,3.582,2978,137
+Set,Purple,PUR,XXS,"Small fringe",6,6,629,2145.1,0.706,599,24
+Set,Purple,PUR,XXXL,"Plus size",7,7,1312,3890.2,1.881,1242,55
+Set,Red,RED,L,"Core size",22,22,24115,94019.1,31.596,22940,807
+Set,Red,RED,M,"Core size",17,17,19915,79203.5,26.903,19072,587
+Set,Red,RED,S,"Core size",19,19,15978,62166.0,21.929,15268,489
+Set,Red,RED,XL,"Plus size",19,19,11792,44558.0,16.42,11217,406
+Set,Red,RED,XS,"Small fringe",16,16,6741,24428.2,9.432,6400,237
+Set,Red,RED,XXL,"Plus size",16,16,6114,24505.3,8.079,5861,174
+Set,Red,RED,XXS,"Small fringe",7,7,1124,3786.6,1.431,1071,39
+Set,Red,RED,XXXL,"Plus size",11,11,2011,8204.8,2.601,1913,72
+Set,White,WHT,L,"Core size",15,15,15157,59440.6,21.777,14475,475
+Set,White,WHT,M,"Core size",15,15,21499,81185.3,29.52,20367,787
+Set,White,WHT,S,"Core size",13,13,11750,43999.3,16.401,11209,376
+Set,White,WHT,XL,"Plus size",13,13,15075,55030.1,22.524,14298,566
+Set,White,WHT,XS,"Small fringe",9,9,5821,19171.9,8.94,5588,164
+Set,White,WHT,XXL,"Plus size",10,10,3579,15635.9,4.566,3416,121
+Set,White,WHT,XXS,"Small fringe",8,8,1012,4050.8,1.161,963,32
+Set,White,WHT,XXXL,"Plus size",11,11,2689,10106.5,4.326,2563,88
+Set,Yellow,YLW,L,"Core size",22,22,20095,87895.3,25.709,18957,830
+Set,Yellow,YLW,M,"Core size",22,22,24204,105495.5,31.444,22822,1029
+Set,Yellow,YLW,S,"Core size",17,17,14309,58307.6,18.713,13577,546
+Set,Yellow,YLW,XL,"Plus size",20,20,13459,53892.1,18.357,12668,569
+Set,Yellow,YLW,XS,"Small fringe",20,20,6952,28332.0,8.984,6578,284
+Set,Yellow,YLW,XXL,"Plus size",18,18,7353,29084.5,10.03,6998,253
+Set,Yellow,YLW,XXS,"Small fringe",13,13,2061,8971.8,2.821,1960,69
+Set,Yellow,YLW,XXXL,"Plus size",9,9,1710,8552.9,2.211,1625,67
+Sleepwear,"African Print",AFR,L,"Core size",5,5,4771,24708.2,13.84,4533,164
+Sleepwear,"African Print",AFR,M,"Core size",6,6,5708,27237.5,16.008,5421,186
+Sleepwear,"African Print",AFR,S,"Core size",6,6,2646,14246.4,7.09,2493,117
+Sleepwear,"African Print",AFR,XL,"Plus size",6,6,3187,15677.6,8.771,3000,137
+Sleepwear,"African Print",AFR,XS,"Small fringe",6,6,1783,8643.6,4.874,1696,60
+Sleepwear,"African Print",AFR,XXL,"Plus size",5,5,1389,6820.2,3.392,1305,64
+Sleepwear,"African Print",AFR,XXS,"Small fringe",2,2,202,1194.4,0.404,191,10
+Sleepwear,"African Print",AFR,XXXL,"Plus size",3,3,552,1862.6,1.442,525,18
+Sleepwear,Beige,BEI,L,"Core size",5,5,5949,27282.7,15.352,5554,298
+Sleepwear,Beige,BEI,M,"Core size",5,5,6938,21927.9,17.74,6557,283
+Sleepwear,Beige,BEI,S,"Core size",6,6,3927,12923.7,9.46,3701,160
+Sleepwear,Beige,BEI,XL,"Plus size",4,4,2282,10288.9,5.397,2160,92
+Sleepwear,Beige,BEI,XS,"Small fringe",3,3,1017,2957.0,2.762,969,34
+Sleepwear,Beige,BEI,XXL,"Plus size",3,3,596,3135.9,1.41,546,38
+Sleepwear,Beige,BEI,XXXL,"Plus size",3,3,656,2412.0,1.378,617,31
+Sleepwear,Black,BLK,L,"Core size",6,6,5924,27750.5,14.108,5591,249
+Sleepwear,Black,BLK,M,"Core size",7,7,7443,31744.6,20.506,6912,399
+Sleepwear,Black,BLK,S,"Core size",5,5,4973,16692.4,15.534,4758,156
+Sleepwear,Black,BLK,XL,"Plus size",7,7,5159,21194.7,13.811,4870,207
+Sleepwear,Black,BLK,XS,"Small fringe",3,3,1748,7718.7,4.818,1669,50
+Sleepwear,Black,BLK,XXL,"Plus size",4,4,1466,6341.8,4.052,1375,68
+Sleepwear,Black,BLK,XXS,"Small fringe",6,6,625,2260.1,1.734,592,25
+Sleepwear,Black,BLK,XXXL,"Plus size",4,4,710,3955.6,1.75,658,41
+Sleepwear,Blue,BLU,L,"Core size",1,1,510,2703.0,1.071,496,6
+Sleepwear,Blue,BLU,M,"Core size",1,1,255,1351.5,0.535,238,14
+Sleepwear,Blue,BLU,XL,"Plus size",1,1,377,1998.1,0.792,363,7
+Sleepwear,Brown,BRN,L,"Core size",6,6,2961,13803.1,8.114,2823,98
+Sleepwear,Brown,BRN,M,"Core size",4,4,3408,12888.6,8.831,3265,98
+Sleepwear,Brown,BRN,S,"Core size",4,4,1431,7484.2,3.544,1365,40
+Sleepwear,Brown,BRN,XL,"Plus size",5,5,2631,11011.8,7.449,2513,85
+Sleepwear,Brown,BRN,XS,"Small fringe",4,4,1244,6559.7,2.955,1192,36
+Sleepwear,Brown,BRN,XXL,"Plus size",2,2,451,2198.5,1.301,431,14
+Sleepwear,Brown,BRN,XXS,"Small fringe",3,3,233,1060.4,0.624,222,7
+Sleepwear,Brown,BRN,XXXL,"Plus size",2,2,215,790.5,0.591,207,4
+Sleepwear,Burgundy,BGM,L,"Core size",5,5,2316,12456.6,5.753,2174,106
+Sleepwear,Burgundy,BGM,M,"Core size",5,5,3749,25413.9,10.747,3565,126
+Sleepwear,Burgundy,BGM,S,"Core size",5,5,2050,12072.5,5.044,1931,91
+Sleepwear,Burgundy,BGM,XL,"Plus size",5,5,1401,9409.1,3.457,1323,58
+Sleepwear,Burgundy,BGM,XS,"Small fringe",4,4,768,4308.0,2.047,722,35
+Sleepwear,Burgundy,BGM,XXL,"Plus size",4,4,561,3450.5,1.587,527,25
+Sleepwear,Burgundy,BGM,XXS,"Small fringe",3,3,143,862.2,0.351,137,5
+Sleepwear,Burgundy,BGM,XXXL,"Plus size",3,3,295,2270.4,0.726,282,9
+Sleepwear,Floral,FLR,L,"Core size",3,3,4007,20423.6,12.53,3800,154
+Sleepwear,Floral,FLR,M,"Core size",3,3,1845,11092.6,4.661,1738,86
+Sleepwear,Floral,FLR,XL,"Plus size",2,2,832,5565.4,1.271,765,54
+Sleepwear,Floral,FLR,XS,"Small fringe",1,1,90,558.0,0.135,84,5
+Sleepwear,Floral,FLR,XXL,"Plus size",1,1,256,1587.2,0.384,239,16
+Sleepwear,Floral,FLR,XXS,"Small fringe",2,2,318,1731.4,0.961,306,8
+Sleepwear,Green,GRN,L,"Core size",4,4,3304,12495.0,9.424,3163,97
+Sleepwear,Green,GRN,M,"Core size",6,6,5402,20643.8,15.019,5200,135
+Sleepwear,Green,GRN,S,"Core size",5,5,3788,16805.9,11.453,3587,145
+Sleepwear,Green,GRN,XL,"Plus size",4,4,2854,10920.6,7.793,2726,87
+Sleepwear,Green,GRN,XS,"Small fringe",4,4,1539,6445.8,4.171,1444,69
+Sleepwear,Green,GRN,XXL,"Plus size",4,4,1142,4572.0,2.596,1082,44
+Sleepwear,Green,GRN,XXS,"Small fringe",2,2,225,650.0,0.372,209,10
+Sleepwear,Green,GRN,XXXL,"Plus size",2,2,259,1178.8,0.592,241,14
+Sleepwear,Grey,GRY,L,"Core size",3,3,1674,6153.6,2.878,1575,76
+Sleepwear,Grey,GRY,M,"Core size",1,1,437,1791.7,1.42,410,21
+Sleepwear,Grey,GRY,S,"Core size",3,3,1270,5808.5,2.126,1191,60
+Sleepwear,Grey,GRY,XL,"Plus size",1,1,457,2833.4,0.685,424,27
+Sleepwear,Grey,GRY,XS,"Small fringe",1,1,232,742.4,0.313,217,13
+Sleepwear,Grey,GRY,XXL,"Plus size",1,1,70,287.0,0.228,65,4
+Sleepwear,Grey,GRY,XXS,"Small fringe",2,2,204,710.4,0.397,189,13
+Sleepwear,Leopard,LEO,L,"Core size",6,6,3142,14871.0,9.422,2994,106
+Sleepwear,Leopard,LEO,M,"Core size",8,8,4531,22223.3,12.265,4306,153
+Sleepwear,Leopard,LEO,S,"Core size",5,5,2477,13499.2,7.445,2353,94
+Sleepwear,Leopard,LEO,XL,"Plus size",7,7,4093,21015.5,11.623,3878,164
+Sleepwear,Leopard,LEO,XS,"Small fringe",7,7,2841,14291.2,7.573,2681,115
+Sleepwear,Leopard,LEO,XXL,"Plus size",6,6,1397,8229.5,4.106,1322,58
+Sleepwear,Leopard,LEO,XXS,"Small fringe",5,5,610,3774.2,1.952,583,20
+Sleepwear,Leopard,LEO,XXXL,"Plus size",4,4,462,2076.6,1.488,448,7
+Sleepwear,"Mixed Print",MIX,L,"Core size",4,4,2136,15643.7,6.311,2029,77
+Sleepwear,"Mixed Print",MIX,M,"Core size",3,3,2084,16227.5,6.266,1979,80
+Sleepwear,"Mixed Print",MIX,S,"Core size",3,3,1192,9480.2,3.4,1142,39
+Sleepwear,"Mixed Print",MIX,XL,"Plus size",4,4,1480,10778.0,4.439,1411,51
+Sleepwear,"Mixed Print",MIX,XS,"Small fringe",4,4,884,6169.2,2.777,857,11
+Sleepwear,"Mixed Print",MIX,XXL,"Plus size",3,3,835,5746.5,2.519,794,32
+Sleepwear,"Mixed Print",MIX,XXS,"Small fringe",1,1,120,984.0,0.39,117,1
+Sleepwear,"Mixed Print",MIX,XXXL,"Plus size",1,1,59,495.6,0.096,56,3
+Sleepwear,Nude,NUD,L,"Core size",6,6,5214,27345.9,11.893,4928,212
+Sleepwear,Nude,NUD,M,"Core size",6,6,5837,23891.5,14.052,5555,205
+Sleepwear,Nude,NUD,S,"Core size",7,7,4467,21203.0,10.9,4239,173
+Sleepwear,Nude,NUD,XL,"Plus size",6,6,2873,12638.5,6.041,2737,93
+Sleepwear,Nude,NUD,XS,"Small fringe",2,2,472,1386.4,0.87,444,21
+Sleepwear,Nude,NUD,XXL,"Plus size",6,6,1626,7139.6,3.938,1548,56
+Sleepwear,Nude,NUD,XXS,"Small fringe",3,3,406,1197.5,0.682,385,16
+Sleepwear,Nude,NUD,XXXL,"Plus size",5,5,894,3430.0,1.754,840,42
+Sleepwear,Orange,ORG,L,"Core size",4,4,3457,14484.8,10.373,3309,102
+Sleepwear,Orange,ORG,M,"Core size",3,3,2034,10289.2,4.433,1903,108
+Sleepwear,Orange,ORG,S,"Core size",5,5,3383,14667.8,8.805,3180,155
+Sleepwear,Orange,ORG,XL,"Plus size",4,4,1768,7516.6,4.121,1650,96
+Sleepwear,Orange,ORG,XS,"Small fringe",3,3,1214,5156.3,2.778,1144,53
+Sleepwear,Orange,ORG,XXL,"Plus size",4,4,1694,7633.2,4.788,1632,46
+Sleepwear,Orange,ORG,XXS,"Small fringe",1,1,89,284.8,0.12,83,5
+Sleepwear,Orange,ORG,XXXL,"Plus size",1,1,67,174.2,0.201,66,1
+Sleepwear,Pink,PNK,L,"Core size",5,5,3240,14312.0,7.202,3071,121
+Sleepwear,Pink,PNK,M,"Core size",4,4,2367,9390.9,6.172,2250,81
+Sleepwear,Pink,PNK,S,"Core size",4,4,1968,9568.2,5.154,1850,87
+Sleepwear,Pink,PNK,XL,"Plus size",6,6,1522,6852.6,3.964,1442,64
+Sleepwear,Pink,PNK,XS,"Small fringe",6,6,1023,4727.2,2.504,970,36
+Sleepwear,Pink,PNK,XXL,"Plus size",4,4,908,4383.0,2.367,871,21
+Sleepwear,Pink,PNK,XXS,"Small fringe",3,3,150,640.2,0.356,142,6
+Sleepwear,Pink,PNK,XXXL,"Plus size",3,3,254,1214.7,0.463,242,7
+Sleepwear,Purple,PUR,L,"Core size",2,2,832,2258.2,1.613,789,33
+Sleepwear,Purple,PUR,M,"Core size",5,5,3207,19618.0,7.15,3032,124
+Sleepwear,Purple,PUR,S,"Core size",4,4,1424,8903.0,3.212,1367,37
+Sleepwear,Purple,PUR,XL,"Plus size",5,5,1979,10101.8,4.435,1887,67
+Sleepwear,Purple,PUR,XS,"Small fringe",3,3,968,4838.1,2.286,928,24
+Sleepwear,Purple,PUR,XXL,"Plus size",2,2,244,686.8,0.462,234,6
+Sleepwear,Purple,PUR,XXXL,"Plus size",3,3,321,1820.5,0.762,308,9
+Sleepwear,Red,RED,L,"Core size",8,8,4417,19186.3,10.879,4201,155
+Sleepwear,Red,RED,M,"Core size",7,7,4241,17003.0,10.229,4003,188
+Sleepwear,Red,RED,S,"Core size",5,5,2000,9362.3,4.437,1893,80
+Sleepwear,Red,RED,XL,"Plus size",8,8,2956,11758.6,6.575,2773,139
+Sleepwear,Red,RED,XS,"Small fringe",7,7,1117,4257.9,2.69,1070,35
+Sleepwear,Red,RED,XXL,"Plus size",7,7,1393,6797.9,3.359,1322,51
+Sleepwear,Red,RED,XXS,"Small fringe",4,4,314,1068.7,0.506,298,12
+Sleepwear,Red,RED,XXXL,"Plus size",4,4,376,1353.7,0.883,359,13
+Sleepwear,White,WHT,L,"Core size",9,9,7654,43340.3,18.387,7191,362
+Sleepwear,White,WHT,M,"Core size",10,10,10334,50489.3,25.796,9726,485
+Sleepwear,White,WHT,S,"Core size",5,5,2190,12094.4,5.936,2127,35
+Sleepwear,White,WHT,XL,"Plus size",9,9,4661,25723.1,12.893,4389,202
+Sleepwear,White,WHT,XS,"Small fringe",4,4,1271,8158.8,3.11,1187,66
+Sleepwear,White,WHT,XXL,"Plus size",5,5,1826,11540.5,5.586,1745,60
+Sleepwear,White,WHT,XXS,"Small fringe",6,6,640,3814.8,1.512,607,28
+Sleepwear,White,WHT,XXXL,"Plus size",7,7,1334,6503.3,3.674,1259,56
+Sleepwear,Yellow,YLW,L,"Core size",5,5,3216,12814.0,8.207,3047,118
+Sleepwear,Yellow,YLW,M,"Core size",4,4,3605,14724.5,10.832,3435,125
+Sleepwear,Yellow,YLW,S,"Core size",5,5,2624,10492.5,6.865,2497,92
+Sleepwear,Yellow,YLW,XL,"Plus size",3,3,2134,9513.9,6.213,2013,96
+Sleepwear,Yellow,YLW,XS,"Small fringe",3,3,781,3648.7,2.252,745,27
+Sleepwear,Yellow,YLW,XXL,"Plus size",5,5,1151,5258.2,3.14,1094,40
+Sleepwear,Yellow,YLW,XXS,"Small fringe",3,3,274,1379.0,0.833,261,8
+Sleepwear,Yellow,YLW,XXXL,"Plus size",2,2,223,1139.8,0.694,220,2
+"Sport Bra","African Print",AFR,L,"Core size",4,4,4316,19191.2,4.491,4125,124
+"Sport Bra","African Print",AFR,M,"Core size",5,5,6110,25088.0,5.884,5862,173
+"Sport Bra","African Print",AFR,S,"Core size",4,4,3574,16278.2,3.341,3394,127
+"Sport Bra","African Print",AFR,XL,"Plus size",5,5,6210,27262.1,6.886,5959,161
+"Sport Bra","African Print",AFR,XS,"Small fringe",3,3,2286,10888.6,2.138,2172,77
+"Sport Bra","African Print",AFR,XXL,"Plus size",4,4,1724,7622.2,1.72,1656,48
+"Sport Bra","African Print",AFR,XXS,"Small fringe",4,4,655,2919.3,0.62,625,21
+"Sport Bra","African Print",AFR,XXXL,"Plus size",3,3,862,3931.8,0.863,824,25
+"Sport Bra",Beige,BEI,L,"Core size",5,5,5721,33232.8,5.046,5414,235
+"Sport Bra",Beige,BEI,M,"Core size",6,6,8172,46377.2,7.732,7755,287
+"Sport Bra",Beige,BEI,S,"Core size",5,5,6074,36087.2,5.432,5727,257
+"Sport Bra",Beige,BEI,XL,"Plus size",5,5,4937,26242.5,4.591,4666,198
+"Sport Bra",Beige,BEI,XS,"Small fringe",3,3,1035,4768.9,0.981,997,24
+"Sport Bra",Beige,BEI,XXL,"Plus size",4,4,1594,9075.1,1.404,1511,59
+"Sport Bra",Beige,BEI,XXS,"Small fringe",4,4,458,2136.6,0.454,443,11
+"Sport Bra",Beige,BEI,XXXL,"Plus size",3,3,581,3463.0,0.481,544,28
+"Sport Bra",Black,BLK,L,"Core size",4,4,3002,9304.7,2.837,2822,131
+"Sport Bra",Black,BLK,M,"Core size",5,5,6612,28128.3,5.392,6277,218
+"Sport Bra",Black,BLK,S,"Core size",5,5,4213,14650.0,3.573,4076,90
+"Sport Bra",Black,BLK,XL,"Plus size",4,4,1823,5251.4,1.689,1723,73
+"Sport Bra",Black,BLK,XS,"Small fringe",5,5,2448,9300.2,1.958,2315,98
+"Sport Bra",Black,BLK,XXL,"Plus size",4,4,1870,5578.2,1.744,1753,87
+"Sport Bra",Black,BLK,XXS,"Small fringe",5,5,505,1980.0,0.416,484,16
+"Sport Bra",Black,BLK,XXXL,"Plus size",3,3,710,1841.7,0.633,680,20
+"Sport Bra",Blue,BLU,L,"Core size",8,8,13530,48795.9,14.681,12893,454
+"Sport Bra",Blue,BLU,M,"Core size",8,8,13657,51335.0,14.357,13086,375
+"Sport Bra",Blue,BLU,S,"Core size",7,7,8611,31136.9,9.371,8313,189
+"Sport Bra",Blue,BLU,XL,"Plus size",8,8,7525,27934.2,7.905,7220,195
+"Sport Bra",Blue,BLU,XS,"Small fringe",8,8,3622,13681.3,3.737,3484,90
+"Sport Bra",Blue,BLU,XXL,"Plus size",6,6,4603,17263.5,4.906,4436,104
+"Sport Bra",Blue,BLU,XXS,"Small fringe",6,6,698,2465.0,0.737,679,13
+"Sport Bra",Blue,BLU,XXXL,"Plus size",7,7,1434,4927.5,1.566,1364,51
+"Sport Bra",Brown,BRN,L,"Core size",4,4,9381,44039.8,8.926,8909,338
+"Sport Bra",Brown,BRN,M,"Core size",4,4,3783,19470.3,3.174,3608,118
+"Sport Bra",Brown,BRN,S,"Core size",3,3,6148,27250.0,6.026,5835,230
+"Sport Bra",Brown,BRN,XL,"Plus size",4,4,2280,14035.5,1.874,2147,96
+"Sport Bra",Brown,BRN,XS,"Small fringe",3,3,1351,7897.6,1.142,1277,55
+"Sport Bra",Brown,BRN,XXL,"Plus size",4,4,4264,16341.1,4.385,4080,106
+"Sport Bra",Brown,BRN,XXS,"Small fringe",2,2,194,723.1,0.159,191,1
+"Sport Bra",Brown,BRN,XXXL,"Plus size",2,2,182,606.8,0.152,172,8
+"Sport Bra",Burgundy,BGM,L,"Core size",5,5,6342,22755.2,6.816,6110,143
+"Sport Bra",Burgundy,BGM,M,"Core size",6,6,5923,20622.4,5.942,5715,126
+"Sport Bra",Burgundy,BGM,S,"Core size",7,7,5120,18773.4,5.237,4925,120
+"Sport Bra",Burgundy,BGM,XL,"Plus size",4,4,3242,11406.5,3.498,3085,129
+"Sport Bra",Burgundy,BGM,XS,"Small fringe",6,6,2402,8565.6,2.535,2313,52
+"Sport Bra",Burgundy,BGM,XXL,"Plus size",4,4,2237,6546.9,2.207,2160,47
+"Sport Bra",Burgundy,BGM,XXS,"Small fringe",3,3,477,1523.2,0.494,458,14
+"Sport Bra",Burgundy,BGM,XXXL,"Plus size",5,5,728,2356.0,0.722,698,20
+"Sport Bra",Floral,FLR,L,"Core size",4,4,5341,23464.6,6.414,5161,103
+"Sport Bra",Floral,FLR,M,"Core size",5,5,5196,23219.9,6.096,4999,107
+"Sport Bra",Floral,FLR,S,"Core size",4,4,2805,13308.9,3.501,2673,92
+"Sport Bra",Floral,FLR,XL,"Plus size",4,4,3253,13696.2,3.929,3144,74
+"Sport Bra",Floral,FLR,XS,"Small fringe",3,3,1169,4801.8,1.374,1118,36
+"Sport Bra",Floral,FLR,XXL,"Plus size",3,3,1338,6661.9,1.694,1269,47
+"Sport Bra",Floral,FLR,XXS,"Small fringe",2,2,433,2341.4,0.488,424,4
+"Sport Bra",Floral,FLR,XXXL,"Plus size",3,3,388,1616.9,0.466,377,8
+"Sport Bra",Green,GRN,L,"Core size",5,5,4747,17881.1,4.793,4551,132
+"Sport Bra",Green,GRN,M,"Core size",3,3,3576,12945.4,3.905,3468,57
+"Sport Bra",Green,GRN,S,"Core size",5,5,2390,8540.4,2.486,2276,82
+"Sport Bra",Green,GRN,XL,"Plus size",4,4,2725,9623.7,2.846,2607,78
+"Sport Bra",Green,GRN,XS,"Small fringe",3,3,967,3361.9,1.08,921,34
+"Sport Bra",Green,GRN,XXL,"Plus size",4,4,1160,4528.4,1.2,1118,23
+"Sport Bra",Green,GRN,XXS,"Small fringe",3,3,327,1241.7,0.325,315,8
+"Sport Bra",Green,GRN,XXXL,"Plus size",3,3,588,2533.0,0.545,573,8
+"Sport Bra",Grey,GRY,L,"Core size",3,3,2664,11702.7,2.121,2555,72
+"Sport Bra",Grey,GRY,M,"Core size",5,5,4435,18056.6,3.615,4251,123
+"Sport Bra",Grey,GRY,S,"Core size",4,4,1853,6538.5,1.669,1767,58
+"Sport Bra",Grey,GRY,XL,"Plus size",5,5,3407,14978.0,2.898,3259,100
+"Sport Bra",Grey,GRY,XS,"Small fringe",2,2,675,2610.9,0.517,647,16
+"Sport Bra",Grey,GRY,XXL,"Plus size",2,2,393,1020.0,0.335,382,8
+"Sport Bra",Grey,GRY,XXS,"Small fringe",1,1,81,170.1,0.067,77,2
+"Sport Bra",Grey,GRY,XXXL,"Plus size",3,3,402,1415.7,0.363,385,10
+"Sport Bra",Leopard,LEO,L,"Core size",6,6,7547,34910.5,7.169,7044,380
+"Sport Bra",Leopard,LEO,M,"Core size",6,6,5873,29766.4,6.06,5587,199
+"Sport Bra",Leopard,LEO,S,"Core size",6,6,4805,23699.7,5.214,4568,177
+"Sport Bra",Leopard,LEO,XL,"Plus size",7,7,4927,20858.3,4.908,4675,172
+"Sport Bra",Leopard,LEO,XS,"Small fringe",4,4,1416,7001.1,1.382,1321,74
+"Sport Bra",Leopard,LEO,XXL,"Plus size",5,5,1573,7132.4,1.504,1469,78
+"Sport Bra",Leopard,LEO,XXS,"Small fringe",4,4,655,3250.0,0.617,612,36
+"Sport Bra",Leopard,LEO,XXXL,"Plus size",5,5,1009,4602.2,1.02,950,46
+"Sport Bra","Mixed Print",MIX,L,"Core size",5,5,2839,13670.0,2.895,2730,79
+"Sport Bra","Mixed Print",MIX,M,"Core size",4,4,4818,23596.9,5.24,4579,177
+"Sport Bra","Mixed Print",MIX,S,"Core size",3,3,1592,7716.9,1.567,1520,49
+"Sport Bra","Mixed Print",MIX,XL,"Plus size",5,5,3239,16143.3,3.468,3108,79
+"Sport Bra","Mixed Print",MIX,XS,"Small fringe",4,4,1644,7185.1,1.589,1563,59
+"Sport Bra","Mixed Print",MIX,XXL,"Plus size",3,3,485,2124.1,0.515,464,14
+"Sport Bra","Mixed Print",MIX,XXS,"Small fringe",2,2,149,838.1,0.201,141,5
+"Sport Bra","Mixed Print",MIX,XXXL,"Plus size",4,4,595,2780.6,0.621,578,9
+"Sport Bra",Nude,NUD,L,"Core size",4,4,3753,14926.3,3.815,3576,133
+"Sport Bra",Nude,NUD,M,"Core size",5,5,4072,15038.0,3.959,3867,141
+"Sport Bra",Nude,NUD,S,"Core size",5,5,3154,12745.9,3.158,3005,98
+"Sport Bra",Nude,NUD,XL,"Plus size",5,5,2606,9654.2,2.594,2488,81
+"Sport Bra",Nude,NUD,XS,"Small fringe",4,4,986,4041.3,1.006,936,33
+"Sport Bra",Nude,NUD,XXL,"Plus size",2,2,332,1622.7,0.385,310,16
+"Sport Bra",Nude,NUD,XXS,"Small fringe",3,3,271,1145.8,0.276,262,8
+"Sport Bra",Nude,NUD,XXXL,"Plus size",2,2,172,710.7,0.193,162,8
+"Sport Bra",Orange,ORG,L,"Core size",4,4,4324,20665.0,4.679,4054,213
+"Sport Bra",Orange,ORG,M,"Core size",7,7,8914,35577.5,9.016,8600,205
+"Sport Bra",Orange,ORG,S,"Core size",6,6,3973,17121.1,4.191,3752,165
+"Sport Bra",Orange,ORG,XL,"Plus size",5,5,3222,13964.4,3.352,3073,102
+"Sport Bra",Orange,ORG,XS,"Small fringe",4,4,1209,5286.3,1.331,1158,33
+"Sport Bra",Orange,ORG,XXL,"Plus size",4,4,1687,8246.6,1.704,1599,64
+"Sport Bra",Orange,ORG,XXS,"Small fringe",1,1,333,1764.9,0.31,306,23
+"Sport Bra",Orange,ORG,XXXL,"Plus size",2,2,364,1366.4,0.399,351,7
+"Sport Bra",Pink,PNK,L,"Core size",5,5,5303,23897.1,4.955,5064,187
+"Sport Bra",Pink,PNK,M,"Core size",6,6,13222,53339.9,13.094,12686,389
+"Sport Bra",Pink,PNK,S,"Core size",5,5,7087,28205.7,7.056,6740,242
+"Sport Bra",Pink,PNK,XL,"Plus size",5,5,3821,13984.6,3.855,3680,93
+"Sport Bra",Pink,PNK,XS,"Small fringe",4,4,2831,10357.3,2.895,2718,76
+"Sport Bra",Pink,PNK,XXL,"Plus size",4,4,1931,8009.2,1.808,1829,74
+"Sport Bra",Pink,PNK,XXS,"Small fringe",4,4,795,2924.3,0.807,768,21
+"Sport Bra",Pink,PNK,XXXL,"Plus size",3,3,798,3435.4,0.727,747,38
+"Sport Bra",Purple,PUR,L,"Core size",6,6,8394,38509.1,7.781,8023,241
+"Sport Bra",Purple,PUR,M,"Core size",4,4,6452,23930.5,6.337,6179,177
+"Sport Bra",Purple,PUR,S,"Core size",6,6,6476,28395.3,5.895,6152,242
+"Sport Bra",Purple,PUR,XL,"Plus size",4,4,3343,10104.2,3.325,3225,84
+"Sport Bra",Purple,PUR,XS,"Small fringe",3,3,1301,4558.7,1.365,1233,47
+"Sport Bra",Purple,PUR,XXL,"Plus size",3,3,1120,6874.3,0.923,1051,48
+"Sport Bra",Purple,PUR,XXS,"Small fringe",1,1,43,245.1,0.052,40,2
+"Sport Bra",Purple,PUR,XXXL,"Plus size",2,2,454,2268.3,0.38,435,13
+"Sport Bra",Red,RED,L,"Core size",5,5,5535,27884.0,4.832,5304,156
+"Sport Bra",Red,RED,M,"Core size",6,6,6092,27246.4,6.065,5854,154
+"Sport Bra",Red,RED,S,"Core size",5,5,5074,20856.5,5.163,4864,144
+"Sport Bra",Red,RED,XL,"Plus size",5,5,5455,22000.4,5.375,5258,132
+"Sport Bra",Red,RED,XS,"Small fringe",3,3,555,2990.0,0.634,534,12
+"Sport Bra",Red,RED,XXL,"Plus size",4,4,1196,6286.3,1.093,1141,31
+"Sport Bra",Red,RED,XXS,"Small fringe",2,2,177,978.4,0.221,169,4
+"Sport Bra",Red,RED,XXXL,"Plus size",2,2,724,3446.4,0.564,703,10
+"Sport Bra",White,WHT,L,"Core size",8,8,11220,55280.2,12.468,10753,313
+"Sport Bra",White,WHT,M,"Core size",9,9,17283,77904.3,19.438,16543,561
+"Sport Bra",White,WHT,S,"Core size",8,8,7972,39848.1,8.699,7638,227
+"Sport Bra",White,WHT,XL,"Plus size",6,6,6548,32457.4,7.465,6277,195
+"Sport Bra",White,WHT,XS,"Small fringe",4,4,1885,11410.2,1.874,1771,92
+"Sport Bra",White,WHT,XXL,"Plus size",5,5,2617,13885.3,2.917,2504,76
+"Sport Bra",White,WHT,XXS,"Small fringe",3,3,477,3139.6,0.429,454,19
+"Sport Bra",White,WHT,XXXL,"Plus size",4,4,1087,4276.4,1.332,1041,30
+"Sport Bra",Yellow,YLW,L,"Core size",6,6,11031,42875.9,10.7,10479,375
+"Sport Bra",Yellow,YLW,M,"Core size",7,7,10934,50857.9,10.672,10273,502
+"Sport Bra",Yellow,YLW,S,"Core size",6,6,5526,25231.6,5.003,5239,221
+"Sport Bra",Yellow,YLW,XL,"Plus size",5,5,3141,17753.3,2.548,2956,139
+"Sport Bra",Yellow,YLW,XS,"Small fringe",3,3,1866,6233.4,2.143,1757,75
+"Sport Bra",Yellow,YLW,XXL,"Plus size",4,4,1074,4611.0,0.86,1005,55
+"Sport Bra",Yellow,YLW,XXS,"Small fringe",5,5,745,2528.4,0.792,719,15
+"Sport Bra",Yellow,YLW,XXXL,"Plus size",3,3,540,2433.6,0.387,516,15

@@ -1,0 +1,7 @@
+stock_status,product_count,sku_count,batch_count,current_qty,current_amount_rmb,available_qty,locked_qty,qc_hold_qty,defective_qty
+"QC Hold",305,10381,16901,7681425,30832460.5,7277949,289155,77869,36452
+"Partially Locked",296,2432,2737,298152,1246106.2,287655,9104,0,1393
+Overstock,100,362,389,10450,48372.1,10424,0,0,26
+"Slow Moving",125,371,375,8758,33854.6,8738,0,0,20
+Available,101,195,198,1167,5229.0,1167,0,0,0
+"Defective Review",1,1,1,48,120.0,47,0,0,1
