@@ -1,0 +1,121 @@
+﻿customer_id,customer_code,customer_name,region,country,customer_type,customer_level,default_currency,salesperson
+1,CUST0001,Jordan E-commerce Seller 001,Middle East,Jordan,E-commerce Seller,C,USD,Bob Lin
+2,CUST0002,Tanzania Importer/Agent 002,Africa,Tanzania,Importer/Agent,A,USD,Henry Zhou
+3,CUST0003,Australia Wholesaler 003,Other,Australia,Wholesaler,B,USD,Grace Xu
+4,CUST0004,Morocco E-commerce Seller 004,Africa,Morocco,E-commerce Seller,C,USD,Frank Li
+5,CUST0005,Chile Brand Owner 005,South America,Chile,Brand Owner,A,BRL,Bob Lin
+6,CUST0006,Australia Wholesaler 006,Other,Australia,Wholesaler,B,USD,Cindy Wu
+7,CUST0007,UAE Wholesaler 007,Middle East,UAE,Wholesaler,B,USD,Cindy Wu
+8,CUST0008,Chile Cash Buyer 008,South America,Chile,Cash Buyer,A,USD,Alice Chen
+9,CUST0009,Nigeria Brand Owner 009,Africa,Nigeria,Brand Owner,B,USD,Cindy Wu
+10,CUST0010,Ethiopia Brand Owner 010,Africa,Ethiopia,Brand Owner,B,USD,Bob Lin
+11,CUST0011,Nigeria Wholesaler 011,Africa,Nigeria,Wholesaler,B,USD,Eva Huang
+12,CUST0012,Tanzania Importer/Agent 012,Africa,Tanzania,Importer/Agent,C,USD,David Zhang
+13,CUST0013,Angola Cash Buyer 013,Africa,Angola,Cash Buyer,B,USD,Eva Huang
+14,CUST0014,Angola Chain Retailer 014,Africa,Angola,Chain Retailer,B,USD,Cindy Wu
+15,CUST0015,Ghana Supermarket/Department Store 015,Africa,Ghana,Supermarket/Department Store,A,USD,Bob Lin
+16,CUST0016,Ethiopia E-commerce Seller 016,Africa,Ethiopia,E-commerce Seller,A,USD,Eva Huang
+17,CUST0017,Peru Trading Company 017,South America,Peru,Trading Company,B,BRL,Bob Lin
+18,CUST0018,Angola Trading Company 018,Africa,Angola,Trading Company,A,USD,Grace Xu
+19,CUST0019,Brazil Wholesaler 019,South America,Brazil,Wholesaler,C,USD,Henry Zhou
+20,CUST0020,Ecuador Wholesaler 020,South America,Ecuador,Wholesaler,B,USD,Bob Lin
+21,CUST0021,Peru Wholesaler 021,South America,Peru,Wholesaler,B,BRL,Alice Chen
+22,CUST0022,Tanzania Supermarket/Department Store 022,Africa,Tanzania,Supermarket/Department Store,A,USD,Eva Huang
+23,CUST0023,South Africa Trading Company 023,Africa,South Africa,Trading Company,B,USD,Eva Huang
+24,CUST0024,Brazil Wholesaler 024,South America,Brazil,Wholesaler,B,USD,Eva Huang
+25,CUST0025,Brazil E-commerce Seller 025,South America,Brazil,E-commerce Seller,C,BRL,Grace Xu
+26,CUST0026,Angola Supermarket/Department Store 026,Africa,Angola,Supermarket/Department Store,B,USD,Alice Chen
+27,CUST0027,Oman Importer/Agent 027,Middle East,Oman,Importer/Agent,C,USD,David Zhang
+28,CUST0028,Philippines Supermarket/Department Store 028,Other,Philippines,Supermarket/Department Store,B,USD,David Zhang
+29,CUST0029,Kenya Brand Owner 029,Africa,Kenya,Brand Owner,C,USD,Alice Chen
+30,CUST0030,Morocco Chain Retailer 030,Africa,Morocco,Chain Retailer,C,USD,Eva Huang
+31,CUST0031,UK Chain Retailer 031,Other,UK,Chain Retailer,B,USD,David Zhang
+32,CUST0032,Peru Cash Buyer 032,South America,Peru,Cash Buyer,B,BRL,Alice Chen
+33,CUST0033,Argentina Brand Owner 033,South America,Argentina,Brand Owner,C,USD,Grace Xu
+34,CUST0034,Australia Supermarket/Department Store 034,Other,Australia,Supermarket/Department Store,B,USD,Frank Li
+35,CUST0035,Ghana Importer/Agent 035,Africa,Ghana,Importer/Agent,B,USD,Eva Huang
+36,CUST0036,Colombia Brand Owner 036,South America,Colombia,Brand Owner,C,BRL,Cindy Wu
+37,CUST0037,Tanzania Chain Retailer 037,Africa,Tanzania,Chain Retailer,B,USD,Eva Huang
+38,CUST0038,Qatar Supermarket/Department Store 038,Middle East,Qatar,Supermarket/Department Store,B,USD,Bob Lin
+39,CUST0039,Angola E-commerce Seller 039,Africa,Angola,E-commerce Seller,B,USD,Henry Zhou
+40,CUST0040,Kenya E-commerce Seller 040,Africa,Kenya,E-commerce Seller,C,USD,Grace Xu
+41,CUST0041,Jordan Brand Owner 041,Middle East,Jordan,Brand Owner,B,USD,Alice Chen
+42,CUST0042,Colombia Chain Retailer 042,South America,Colombia,Chain Retailer,B,USD,Frank Li
+43,CUST0043,Nigeria Brand Owner 043,Africa,Nigeria,Brand Owner,C,USD,Henry Zhou
+44,CUST0044,Argentina Supermarket/Department Store 044,South America,Argentina,Supermarket/Department Store,B,USD,Cindy Wu
+45,CUST0045,South Africa Chain Retailer 045,Africa,South Africa,Chain Retailer,C,USD,Cindy Wu
+46,CUST0046,Tanzania Brand Owner 046,Africa,Tanzania,Brand Owner,C,USD,Bob Lin
+47,CUST0047,Jordan Cash Buyer 047,Middle East,Jordan,Cash Buyer,A,USD,Bob Lin
+48,CUST0048,Nigeria E-commerce Seller 048,Africa,Nigeria,E-commerce Seller,C,USD,Cindy Wu
+49,CUST0049,Nigeria Wholesaler 049,Africa,Nigeria,Wholesaler,B,USD,Grace Xu
+50,CUST0050,Ecuador Brand Owner 050,South America,Ecuador,Brand Owner,B,USD,Eva Huang
+51,CUST0051,Kuwait Importer/Agent 051,Middle East,Kuwait,Importer/Agent,C,USD,Eva Huang
+52,CUST0052,South Africa Chain Retailer 052,Africa,South Africa,Chain Retailer,B,USD,Bob Lin
+53,CUST0053,Angola Importer/Agent 053,Africa,Angola,Importer/Agent,A,USD,Henry Zhou
+54,CUST0054,South Africa Importer/Agent 054,Africa,South Africa,Importer/Agent,B,USD,Cindy Wu
+55,CUST0055,Ecuador Chain Retailer 055,South America,Ecuador,Chain Retailer,B,BRL,Frank Li
+56,CUST0056,Tanzania Supermarket/Department Store 056,Africa,Tanzania,Supermarket/Department Store,B,USD,Henry Zhou
+57,CUST0057,Peru E-commerce Seller 057,South America,Peru,E-commerce Seller,C,USD,David Zhang
+58,CUST0058,Ethiopia Wholesaler 058,Africa,Ethiopia,Wholesaler,B,USD,Frank Li
+59,CUST0059,Argentina Cash Buyer 059,South America,Argentina,Cash Buyer,B,USD,Grace Xu
+60,CUST0060,UAE E-commerce Seller 060,Middle East,UAE,E-commerce Seller,C,USD,Eva Huang
+61,CUST0061,Kenya Brand Owner 061,Africa,Kenya,Brand Owner,B,USD,Cindy Wu
+62,CUST0062,Malaysia Brand Owner 062,Other,Malaysia,Brand Owner,C,USD,Henry Zhou
+63,CUST0063,Brazil E-commerce Seller 063,South America,Brazil,E-commerce Seller,C,BRL,Alice Chen
+64,CUST0064,Morocco Wholesaler 064,Africa,Morocco,Wholesaler,B,USD,Cindy Wu
+65,CUST0065,Colombia Supermarket/Department Store 065,South America,Colombia,Supermarket/Department Store,C,USD,Cindy Wu
+66,CUST0066,Jordan Chain Retailer 066,Middle East,Jordan,Chain Retailer,B,USD,David Zhang
+67,CUST0067,Jordan E-commerce Seller 067,Middle East,Jordan,E-commerce Seller,B,USD,David Zhang
+68,CUST0068,Chile Cash Buyer 068,South America,Chile,Cash Buyer,B,USD,Henry Zhou
+69,CUST0069,Kenya Cash Buyer 069,Africa,Kenya,Cash Buyer,C,USD,Henry Zhou
+70,CUST0070,Qatar Trading Company 070,Middle East,Qatar,Trading Company,A,USD,Cindy Wu
+71,CUST0071,Tanzania Importer/Agent 071,Africa,Tanzania,Importer/Agent,B,USD,Eva Huang
+72,CUST0072,Nigeria E-commerce Seller 072,Africa,Nigeria,E-commerce Seller,A,USD,Cindy Wu
+73,CUST0073,Angola Importer/Agent 073,Africa,Angola,Importer/Agent,B,USD,Alice Chen
+74,CUST0074,Morocco Brand Owner 074,Africa,Morocco,Brand Owner,B,USD,Cindy Wu
+75,CUST0075,Ecuador Brand Owner 075,South America,Ecuador,Brand Owner,A,USD,Alice Chen
+76,CUST0076,UAE Cash Buyer 076,Middle East,UAE,Cash Buyer,A,USD,Alice Chen
+77,CUST0077,Jordan Cash Buyer 077,Middle East,Jordan,Cash Buyer,C,USD,Frank Li
+78,CUST0078,Kenya Cash Buyer 078,Africa,Kenya,Cash Buyer,A,USD,Frank Li
+79,CUST0079,Tanzania Importer/Agent 079,Africa,Tanzania,Importer/Agent,C,USD,Cindy Wu
+80,CUST0080,Colombia Chain Retailer 080,South America,Colombia,Chain Retailer,C,BRL,Frank Li
+81,CUST0081,Ethiopia Chain Retailer 081,Africa,Ethiopia,Chain Retailer,B,USD,Eva Huang
+82,CUST0082,Jordan Importer/Agent 082,Middle East,Jordan,Importer/Agent,A,USD,Henry Zhou
+83,CUST0083,Kenya Cash Buyer 083,Africa,Kenya,Cash Buyer,B,USD,Bob Lin
+84,CUST0084,South Africa E-commerce Seller 084,Africa,South Africa,E-commerce Seller,A,USD,Eva Huang
+85,CUST0085,South Africa Chain Retailer 085,Africa,South Africa,Chain Retailer,B,USD,Henry Zhou
+86,CUST0086,Ecuador Chain Retailer 086,South America,Ecuador,Chain Retailer,A,BRL,Alice Chen
+87,CUST0087,Peru Cash Buyer 087,South America,Peru,Cash Buyer,C,USD,Henry Zhou
+88,CUST0088,Morocco Importer/Agent 088,Africa,Morocco,Importer/Agent,C,USD,Frank Li
+89,CUST0089,Angola Importer/Agent 089,Africa,Angola,Importer/Agent,B,USD,Grace Xu
+90,CUST0090,Ecuador Wholesaler 090,South America,Ecuador,Wholesaler,C,BRL,Alice Chen
+91,CUST0091,Ghana Supermarket/Department Store 091,Africa,Ghana,Supermarket/Department Store,A,USD,Cindy Wu
+92,CUST0092,Ethiopia Chain Retailer 092,Africa,Ethiopia,Chain Retailer,B,USD,Eva Huang
+93,CUST0093,Ecuador Brand Owner 093,South America,Ecuador,Brand Owner,B,BRL,Eva Huang
+94,CUST0094,Kenya Wholesaler 094,Africa,Kenya,Wholesaler,B,USD,Cindy Wu
+95,CUST0095,Qatar Brand Owner 095,Middle East,Qatar,Brand Owner,B,USD,Henry Zhou
+96,CUST0096,Qatar E-commerce Seller 096,Middle East,Qatar,E-commerce Seller,B,USD,Bob Lin
+97,CUST0097,Morocco Importer/Agent 097,Africa,Morocco,Importer/Agent,B,USD,Eva Huang
+98,CUST0098,Jordan Wholesaler 098,Middle East,Jordan,Wholesaler,B,USD,Cindy Wu
+99,CUST0099,Philippines Chain Retailer 099,Other,Philippines,Chain Retailer,B,USD,Grace Xu
+100,CUST0100,Angola E-commerce Seller 100,Africa,Angola,E-commerce Seller,B,USD,Frank Li
+101,CUST0101,Peru Trading Company 101,South America,Peru,Trading Company,B,USD,Bob Lin
+102,CUST0102,Ecuador Cash Buyer 102,South America,Ecuador,Cash Buyer,C,BRL,Grace Xu
+103,CUST0103,Jordan Trading Company 103,Middle East,Jordan,Trading Company,C,USD,Alice Chen
+104,CUST0104,Saudi Arabia Trading Company 104,Middle East,Saudi Arabia,Trading Company,C,USD,Henry Zhou
+105,CUST0105,Kenya Importer/Agent 105,Africa,Kenya,Importer/Agent,B,USD,Henry Zhou
+106,CUST0106,Colombia Importer/Agent 106,South America,Colombia,Importer/Agent,B,BRL,Eva Huang
+107,CUST0107,Angola Importer/Agent 107,Africa,Angola,Importer/Agent,C,USD,Bob Lin
+108,CUST0108,Ghana Cash Buyer 108,Africa,Ghana,Cash Buyer,B,USD,Eva Huang
+109,CUST0109,Chile Chain Retailer 109,South America,Chile,Chain Retailer,B,BRL,Henry Zhou
+110,CUST0110,Angola Supermarket/Department Store 110,Africa,Angola,Supermarket/Department Store,B,USD,Bob Lin
+111,CUST0111,Ghana E-commerce Seller 111,Africa,Ghana,E-commerce Seller,C,USD,Eva Huang
+112,CUST0112,Ethiopia Importer/Agent 112,Africa,Ethiopia,Importer/Agent,C,USD,David Zhang
+113,CUST0113,Kenya Brand Owner 113,Africa,Kenya,Brand Owner,C,USD,Henry Zhou
+114,CUST0114,Ghana Chain Retailer 114,Africa,Ghana,Chain Retailer,C,USD,Alice Chen
+115,CUST0115,Nigeria Cash Buyer 115,Africa,Nigeria,Cash Buyer,B,USD,Grace Xu
+116,CUST0116,Kenya Supermarket/Department Store 116,Africa,Kenya,Supermarket/Department Store,C,USD,Eva Huang
+117,CUST0117,South Africa Supermarket/Department Store 117,Africa,South Africa,Supermarket/Department Store,A,USD,Cindy Wu
+118,CUST0118,Nigeria Wholesaler 118,Africa,Nigeria,Wholesaler,C,USD,Bob Lin
+119,CUST0119,Jordan Brand Owner 119,Middle East,Jordan,Brand Owner,A,USD,Alice Chen
+120,CUST0120,Oman Brand Owner 120,Middle East,Oman,Brand Owner,B,USD,Frank Li
