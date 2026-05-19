@@ -141,8 +141,8 @@ export default function InventoryRiskPage({ data }) {
               <BarChart data={statusData}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                 <XAxis dataKey="bucket" tick={{ fontSize: 11 }} />
-                <YAxis tick={{ fontSize: 11 }} tickFormatter={(v) => `${(v/10000).toFixed(0)}万`} />
-                <Tooltip formatter={(v) => [fmt(v), ""]} />
+                <YAxis tick={{ fontSize: 11 }} tickFormatter={(v) => `${(v/10000).toFixed(1)}万件`} />
+                <Tooltip formatter={(v) => [fmt(v) + " 件", ""]} />
                 <Legend />
                 <Bar dataKey="可售库存" stackId="a" fill="#22c55e" />
                 <Bar dataKey="锁定库存" stackId="a" fill="#2563eb" />

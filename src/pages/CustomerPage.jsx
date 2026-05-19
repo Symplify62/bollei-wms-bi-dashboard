@@ -24,7 +24,14 @@ export default function CustomerPage({ data }) {
   const { customerProfit, salespeople, supplierInventory, monthlyMerged } = data;
 
   const customerTop20 = useMemo(
-    () => [...customerProfit].sort((a, b) => b.netProfit - a.netProfit).slice(0, 20),
+    () => [...customerProfit]
+      .sort((a, b) => b.netProfit - a.netProfit)
+      .slice(0, 20)
+      .map((r) => ({
+        ...r,
+        salesAmountWan: +(r.salesAmount / 10000).toFixed(1),
+        netProfitWan: +(r.netProfit / 10000).toFixed(1),
+      })),
     [customerProfit]
   );
 
@@ -97,12 +104,9 @@ export default function CustomerPage({ data }) {
             <ResponsiveContainer width="100%" height="100%">
               <BarChart layout="vertical" data={customerTop20} margin={{ left: 80 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
-                <XAxis type="number" tick={{ fontSize: 11 }} tickFormatter={(v) => `${fmtWan(v)}万`} />
+                <XAxis type="number" tick={{ fontSize: 11 }} unit="万" />
                 <YAxis type="category" dataKey="customerName" width={180} tick={{ fontSize: 10 }} />
-                <Tooltip formatter={(v, name) => {
-                  if (name.includes("万")) return [`¥ ${v} 万`, name];
-                  return [v, name];
-                }} />
+                <Tooltip formatter={(v) => [`${v} 万元`, ""]} />
                 <Legend />
                 <Bar dataKey="salesAmountWan" name="销售额(万)" fill="#2563eb" opacity={0.5} radius={[0,4,4,0]} />
                 <Bar dataKey="netProfitWan" name="净利润(万)" fill="#0f766e" radius={[0,4,4,0]} />
